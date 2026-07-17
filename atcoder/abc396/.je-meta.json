@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc396",
+  "contest_name": "AtCoder Beginner Contest 396",
+  "url": "https://atcoder.jp/contests/abc396",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Triple Four",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_a"
+    },
+    {
+      "id": "b",
+      "name": "Card Pile",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_b"
+    },
+    {
+      "id": "c",
+      "name": "Buy Balls",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_c"
+    },
+    {
+      "id": "d",
+      "name": "Minimum XOR Path",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_d"
+    },
+    {
+      "id": "e",
+      "name": "Min of Restricted Sum",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_e"
+    },
+    {
+      "id": "f",
+      "name": "Rotated Inversions",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_f"
+    },
+    {
+      "id": "g",
+      "name": "Flip Row or Col",
+      "url": "https://atcoder.jp/contests/abc396/tasks/abc396_g"
+    }
+  ]
+}

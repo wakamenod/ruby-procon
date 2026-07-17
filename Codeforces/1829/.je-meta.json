@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1829",
+  "contest_name": "1829",
+  "url": "https://codeforces.com/contest/1829",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Love Story",
+      "url": "https://codeforces.com/contest/1829/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Blank Space",
+      "url": "https://codeforces.com/contest/1829/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Mr. Perfectly Fine",
+      "url": "https://codeforces.com/contest/1829/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Gold Rush",
+      "url": "https://codeforces.com/contest/1829/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "The Lakes",
+      "url": "https://codeforces.com/contest/1829/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Forever Winter",
+      "url": "https://codeforces.com/contest/1829/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Hits Different",
+      "url": "https://codeforces.com/contest/1829/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "Don't Blame Me",
+      "url": "https://codeforces.com/contest/1829/problem/H"
+    }
+  ]
+}

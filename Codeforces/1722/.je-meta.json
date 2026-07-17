@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1722",
+  "contest_name": "1722",
+  "url": "https://codeforces.com/contest/1722",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Spell Check",
+      "url": "https://codeforces.com/contest/1722/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Colourblindness",
+      "url": "https://codeforces.com/contest/1722/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Word Game",
+      "url": "https://codeforces.com/contest/1722/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Line",
+      "url": "https://codeforces.com/contest/1722/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Counting Rectangles",
+      "url": "https://codeforces.com/contest/1722/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "L-shapes",
+      "url": "https://codeforces.com/contest/1722/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Even-Odd XOR",
+      "url": "https://codeforces.com/contest/1722/problem/G"
+    }
+  ]
+}

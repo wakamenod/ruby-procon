@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1807",
+  "contest_name": "1807",
+  "url": "https://codeforces.com/contest/1807",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Plus or Minus",
+      "url": "https://codeforces.com/contest/1807/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Grab the Candies",
+      "url": "https://codeforces.com/contest/1807/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Find and Replace",
+      "url": "https://codeforces.com/contest/1807/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Odd Queries",
+      "url": "https://codeforces.com/contest/1807/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Interview",
+      "url": "https://codeforces.com/contest/1807/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Bouncy Ball",
+      "url": "https://codeforces.com/contest/1807/problem/F"
+    },
+    {
+      "id": "g1",
+      "name": "Subsequence Addition (Easy Version)",
+      "url": "https://codeforces.com/contest/1807/problem/G1"
+    },
+    {
+      "id": "g2",
+      "name": "Subsequence Addition (Hard Version)",
+      "url": "https://codeforces.com/contest/1807/problem/G2"
+    }
+  ]
+}

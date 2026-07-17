@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1669",
+  "contest_name": "1669",
+  "url": "https://codeforces.com/contest/1669",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Division?",
+      "url": "https://codeforces.com/contest/1669/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Triple",
+      "url": "https://codeforces.com/contest/1669/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Odd/Even Increments",
+      "url": "https://codeforces.com/contest/1669/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Colorful Stamp",
+      "url": "https://codeforces.com/contest/1669/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "2-Letter Strings",
+      "url": "https://codeforces.com/contest/1669/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Eating Candies",
+      "url": "https://codeforces.com/contest/1669/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Fall Down",
+      "url": "https://codeforces.com/contest/1669/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "Maximal AND",
+      "url": "https://codeforces.com/contest/1669/problem/H"
+    }
+  ]
+}

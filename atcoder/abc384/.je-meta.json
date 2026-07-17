@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc384",
+  "contest_name": "Toyota Programming Contest 2024#12（AtCoder Beginner Contest 384）",
+  "url": "https://atcoder.jp/contests/abc384",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "aaaadaa",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_a"
+    },
+    {
+      "id": "b",
+      "name": "ARC Division",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_b"
+    },
+    {
+      "id": "c",
+      "name": "Perfect Standings",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_c"
+    },
+    {
+      "id": "d",
+      "name": "Repeated Sequence",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_d"
+    },
+    {
+      "id": "e",
+      "name": "Takahashi is Slime 2",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_e"
+    },
+    {
+      "id": "f",
+      "name": "Double Sum 2",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_f"
+    },
+    {
+      "id": "g",
+      "name": "Abs Sum",
+      "url": "https://atcoder.jp/contests/abc384/tasks/abc384_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc379",
+  "contest_name": "Toyota Programming Contest 2024#11（AtCoder Beginner Contest 379）",
+  "url": "https://atcoder.jp/contests/abc379",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Cyclic",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_a"
+    },
+    {
+      "id": "b",
+      "name": "Strawberries",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_b"
+    },
+    {
+      "id": "c",
+      "name": "Sowing Stones",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_c"
+    },
+    {
+      "id": "d",
+      "name": "Home Garden",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_d"
+    },
+    {
+      "id": "e",
+      "name": "Sum of All Substrings",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_e"
+    },
+    {
+      "id": "f",
+      "name": "Buildings 2",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_f"
+    },
+    {
+      "id": "g",
+      "name": "Count Grid 3-coloring",
+      "url": "https://atcoder.jp/contests/abc379/tasks/abc379_g"
+    }
+  ]
+}

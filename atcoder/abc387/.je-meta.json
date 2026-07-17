@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc387",
+  "contest_name": "AtCoder Beginner Contest 387",
+  "url": "https://atcoder.jp/contests/abc387",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Happy New Year 2025",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_a"
+    },
+    {
+      "id": "b",
+      "name": "9x9 Sum",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_b"
+    },
+    {
+      "id": "c",
+      "name": "Snake Numbers",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_c"
+    },
+    {
+      "id": "d",
+      "name": "Snaky Walk",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_d"
+    },
+    {
+      "id": "e",
+      "name": "Digit Sum Divisible 2",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_e"
+    },
+    {
+      "id": "f",
+      "name": "Count Arrays",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_f"
+    },
+    {
+      "id": "g",
+      "name": "Prime Circuit",
+      "url": "https://atcoder.jp/contests/abc387/tasks/abc387_g"
+    }
+  ]
+}

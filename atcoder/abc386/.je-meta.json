@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc386",
+  "contest_name": "AtCoder Beginner Contest 386",
+  "url": "https://atcoder.jp/contests/abc386",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Full House 2",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_a"
+    },
+    {
+      "id": "b",
+      "name": "Calculator",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_b"
+    },
+    {
+      "id": "c",
+      "name": "Operate 1",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_c"
+    },
+    {
+      "id": "d",
+      "name": "Diagonal Separation",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_d"
+    },
+    {
+      "id": "e",
+      "name": "Maximize XOR",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_e"
+    },
+    {
+      "id": "f",
+      "name": "Operate K",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_f"
+    },
+    {
+      "id": "g",
+      "name": "Many MST",
+      "url": "https://atcoder.jp/contests/abc386/tasks/abc386_g"
+    }
+  ]
+}

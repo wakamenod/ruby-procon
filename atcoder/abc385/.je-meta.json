@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc385",
+  "contest_name": "UNIQUE VISION Programming Contest 2024 Christmas (AtCoder Beginner Contest 385)",
+  "url": "https://atcoder.jp/contests/abc385",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Equally",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_a"
+    },
+    {
+      "id": "b",
+      "name": "Santa Claus 1",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_b"
+    },
+    {
+      "id": "c",
+      "name": "Illuminate Buildings",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_c"
+    },
+    {
+      "id": "d",
+      "name": "Santa Claus 2",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_d"
+    },
+    {
+      "id": "e",
+      "name": "Snowflake Tree",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_e"
+    },
+    {
+      "id": "f",
+      "name": "Visible Buildings",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_f"
+    },
+    {
+      "id": "g",
+      "name": "Counting Buildings",
+      "url": "https://atcoder.jp/contests/abc385/tasks/abc385_g"
+    }
+  ]
+}

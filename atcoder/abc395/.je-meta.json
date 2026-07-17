@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc395",
+  "contest_name": "AtCoder Beginner Contest 395",
+  "url": "https://atcoder.jp/contests/abc395",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Strictly Increasing?",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_a"
+    },
+    {
+      "id": "b",
+      "name": "Make Target",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_b"
+    },
+    {
+      "id": "c",
+      "name": "Shortest Duplicate Subarray",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_c"
+    },
+    {
+      "id": "d",
+      "name": "Pigeon Swap",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_d"
+    },
+    {
+      "id": "e",
+      "name": "Flip Edge",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_e"
+    },
+    {
+      "id": "f",
+      "name": "Smooth Occlusion",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_f"
+    },
+    {
+      "id": "g",
+      "name": "Minimum Steiner Tree 2",
+      "url": "https://atcoder.jp/contests/abc395/tasks/abc395_g"
+    }
+  ]
+}

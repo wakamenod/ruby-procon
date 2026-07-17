@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1703",
+  "contest_name": "1703",
+  "url": "https://codeforces.com/contest/1703",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "YES or YES?",
+      "url": "https://codeforces.com/contest/1703/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "ICPC Balloons",
+      "url": "https://codeforces.com/contest/1703/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Cypher",
+      "url": "https://codeforces.com/contest/1703/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Double Strings",
+      "url": "https://codeforces.com/contest/1703/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Mirror Grid",
+      "url": "https://codeforces.com/contest/1703/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Yet Another Problem About Pairs Satisfying an Inequality",
+      "url": "https://codeforces.com/contest/1703/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Good Key, Bad Key",
+      "url": "https://codeforces.com/contest/1703/problem/G"
+    }
+  ]
+}

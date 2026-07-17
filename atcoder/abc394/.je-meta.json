@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc394",
+  "contest_name": "KAJIMA CORPORATION CONTEST 2025 (AtCoder Beginner Contest 394)",
+  "url": "https://atcoder.jp/contests/abc394",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "22222",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_a"
+    },
+    {
+      "id": "b",
+      "name": "cat",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_b"
+    },
+    {
+      "id": "c",
+      "name": "Debug",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_c"
+    },
+    {
+      "id": "d",
+      "name": "Colorful Bracket Sequence",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_d"
+    },
+    {
+      "id": "e",
+      "name": "Palindromic Shortest Path",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_e"
+    },
+    {
+      "id": "f",
+      "name": "Alkane",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_f"
+    },
+    {
+      "id": "g",
+      "name": "Dense Buildings",
+      "url": "https://atcoder.jp/contests/abc394/tasks/abc394_g"
+    }
+  ]
+}

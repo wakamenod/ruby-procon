@@ -1,0 +1,38 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1694",
+  "contest_name": "1694",
+  "url": "https://codeforces.com/contest/1694",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Creep",
+      "url": "https://codeforces.com/contest/1694/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Paranoid String",
+      "url": "https://codeforces.com/contest/1694/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Directional Increase",
+      "url": "https://codeforces.com/contest/1694/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Fake Plastic Trees",
+      "url": "https://codeforces.com/contest/1694/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Keshi in Search of AmShZ",
+      "url": "https://codeforces.com/contest/1694/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Decinc Dividing",
+      "url": "https://codeforces.com/contest/1694/problem/F"
+    }
+  ]
+}

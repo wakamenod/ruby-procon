@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc382",
+  "contest_name": "AtCoder Beginner Contest 382",
+  "url": "https://atcoder.jp/contests/abc382",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Daily Cookie",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_a"
+    },
+    {
+      "id": "b",
+      "name": "Daily Cookie 2",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_b"
+    },
+    {
+      "id": "c",
+      "name": "Kaiten Sushi",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_c"
+    },
+    {
+      "id": "d",
+      "name": "Keep Distance",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_d"
+    },
+    {
+      "id": "e",
+      "name": "Expansion Packs",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_e"
+    },
+    {
+      "id": "f",
+      "name": "Falling Bars",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_f"
+    },
+    {
+      "id": "g",
+      "name": "Tile Distance 3",
+      "url": "https://atcoder.jp/contests/abc382/tasks/abc382_g"
+    }
+  ]
+}

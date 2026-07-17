@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc393",
+  "contest_name": "AtCoder Beginner Contest 393",
+  "url": "https://atcoder.jp/contests/abc393",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Poisonous Oyster",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_a"
+    },
+    {
+      "id": "b",
+      "name": "A..B..C",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_b"
+    },
+    {
+      "id": "c",
+      "name": "Make it Simple",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_c"
+    },
+    {
+      "id": "d",
+      "name": "Swap to Gather",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_d"
+    },
+    {
+      "id": "e",
+      "name": "GCD of Subset",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_e"
+    },
+    {
+      "id": "f",
+      "name": "Prefix LIS Query",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_f"
+    },
+    {
+      "id": "g",
+      "name": "Unevenness",
+      "url": "https://atcoder.jp/contests/abc393/tasks/abc393_g"
+    }
+  ]
+}

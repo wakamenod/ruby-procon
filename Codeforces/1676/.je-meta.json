@@ -1,0 +1,53 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1676",
+  "contest_name": "1676",
+  "url": "https://codeforces.com/contest/1676",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Lucky?",
+      "url": "https://codeforces.com/contest/1676/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Equal Candies",
+      "url": "https://codeforces.com/contest/1676/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Most Similar Words",
+      "url": "https://codeforces.com/contest/1676/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "X-Sum",
+      "url": "https://codeforces.com/contest/1676/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Eating Queries",
+      "url": "https://codeforces.com/contest/1676/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Longest Strike",
+      "url": "https://codeforces.com/contest/1676/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "White-Black Balanced Subtrees",
+      "url": "https://codeforces.com/contest/1676/problem/G"
+    },
+    {
+      "id": "h1",
+      "name": "Maximum Crossings (Easy Version)",
+      "url": "https://codeforces.com/contest/1676/problem/H1"
+    },
+    {
+      "id": "h2",
+      "name": "Maximum Crossings (Hard Version)",
+      "url": "https://codeforces.com/contest/1676/problem/H2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "1",
+  "contest_name": "yukicoder contest 1",
+  "url": "https://yukicoder.me/contests/1",
+  "tasks": [
+    {
+      "id": "1",
+      "name": "道のショートカット",
+      "url": "https://yukicoder.me/problems/no/1"
+    }
+  ]
+}

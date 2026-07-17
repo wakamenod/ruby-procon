@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1742",
+  "contest_name": "1742",
+  "url": "https://codeforces.com/contest/1742",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Sum",
+      "url": "https://codeforces.com/contest/1742/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Increasing",
+      "url": "https://codeforces.com/contest/1742/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Stripes",
+      "url": "https://codeforces.com/contest/1742/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Coprime",
+      "url": "https://codeforces.com/contest/1742/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Scuza",
+      "url": "https://codeforces.com/contest/1742/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Smaller",
+      "url": "https://codeforces.com/contest/1742/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Orray",
+      "url": "https://codeforces.com/contest/1742/problem/G"
+    }
+  ]
+}

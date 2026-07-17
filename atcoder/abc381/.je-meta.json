@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc381",
+  "contest_name": "AtCoder Beginner Contest 381",
+  "url": "https://atcoder.jp/contests/abc381",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "11/22 String",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_a"
+    },
+    {
+      "id": "b",
+      "name": "1122 String",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_b"
+    },
+    {
+      "id": "c",
+      "name": "11/22 Substring",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_c"
+    },
+    {
+      "id": "d",
+      "name": "1122 Substring",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_d"
+    },
+    {
+      "id": "e",
+      "name": "11/22 Subsequence",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_e"
+    },
+    {
+      "id": "f",
+      "name": "1122 Subsequence",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_f"
+    },
+    {
+      "id": "g",
+      "name": "Fibonacci Product",
+      "url": "https://atcoder.jp/contests/abc381/tasks/abc381_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1760",
+  "contest_name": "1760",
+  "url": "https://codeforces.com/contest/1760",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Medium Number",
+      "url": "https://codeforces.com/contest/1760/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Atilla's Favorite Problem",
+      "url": "https://codeforces.com/contest/1760/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Advantage",
+      "url": "https://codeforces.com/contest/1760/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Challenging Valleys",
+      "url": "https://codeforces.com/contest/1760/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Binary Inversions",
+      "url": "https://codeforces.com/contest/1760/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Quests",
+      "url": "https://codeforces.com/contest/1760/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "SlavicG's Favorite Problem",
+      "url": "https://codeforces.com/contest/1760/problem/G"
+    }
+  ]
+}

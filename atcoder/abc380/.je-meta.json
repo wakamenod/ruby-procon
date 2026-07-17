@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc380",
+  "contest_name": "AtCoder Beginner Contest 380",
+  "url": "https://atcoder.jp/contests/abc380",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "123233",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_a"
+    },
+    {
+      "id": "b",
+      "name": "Hurdle Parsing",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_b"
+    },
+    {
+      "id": "c",
+      "name": "Move Segment",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_c"
+    },
+    {
+      "id": "d",
+      "name": "Strange Mirroring",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_d"
+    },
+    {
+      "id": "e",
+      "name": "1D Bucket Tool",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_e"
+    },
+    {
+      "id": "f",
+      "name": "Exchange Game",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_f"
+    },
+    {
+      "id": "g",
+      "name": "Another Shuffle Window",
+      "url": "https://atcoder.jp/contests/abc380/tasks/abc380_g"
+    }
+  ]
+}

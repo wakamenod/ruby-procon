@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc389",
+  "contest_name": "Toyota Programming Contest  2025（AtCoder Beginner Contest 389)",
+  "url": "https://atcoder.jp/contests/abc389",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "9x9",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_a"
+    },
+    {
+      "id": "b",
+      "name": "tcaF",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_b"
+    },
+    {
+      "id": "c",
+      "name": "Snake Queue",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_c"
+    },
+    {
+      "id": "d",
+      "name": "Squares in Circle",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_d"
+    },
+    {
+      "id": "e",
+      "name": "Square Price",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_e"
+    },
+    {
+      "id": "f",
+      "name": "Rated Range",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_f"
+    },
+    {
+      "id": "g",
+      "name": "Odd Even Graph",
+      "url": "https://atcoder.jp/contests/abc389/tasks/abc389_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc388",
+  "contest_name": "HHKB Programming Contest 2025(AtCoder Beginner Contest 388)",
+  "url": "https://atcoder.jp/contests/abc388",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "?UPC",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_a"
+    },
+    {
+      "id": "b",
+      "name": "Heavy Snake",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_b"
+    },
+    {
+      "id": "c",
+      "name": "Various Kagamimochi",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_c"
+    },
+    {
+      "id": "d",
+      "name": "Coming of Age Celebration",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_d"
+    },
+    {
+      "id": "e",
+      "name": "Simultaneous Kagamimochi",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_e"
+    },
+    {
+      "id": "f",
+      "name": "Dangerous Sugoroku",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_f"
+    },
+    {
+      "id": "g",
+      "name": "Simultaneous Kagamimochi 2",
+      "url": "https://atcoder.jp/contests/abc388/tasks/abc388_g"
+    }
+  ]
+}

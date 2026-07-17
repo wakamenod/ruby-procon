@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1692",
+  "contest_name": "1692",
+  "url": "https://codeforces.com/contest/1692",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Marathon",
+      "url": "https://codeforces.com/contest/1692/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "All Distinct",
+      "url": "https://codeforces.com/contest/1692/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Where's the Bishop?",
+      "url": "https://codeforces.com/contest/1692/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "The Clock",
+      "url": "https://codeforces.com/contest/1692/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Binary Deque",
+      "url": "https://codeforces.com/contest/1692/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "3SUM",
+      "url": "https://codeforces.com/contest/1692/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "2^Sort",
+      "url": "https://codeforces.com/contest/1692/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "Gambling",
+      "url": "https://codeforces.com/contest/1692/problem/H"
+    }
+  ]
+}

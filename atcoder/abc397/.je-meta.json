@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc397",
+  "contest_name": "OMRON Corporation Programming Contest 2025 (AtCoder Beginner Contest 397)",
+  "url": "https://atcoder.jp/contests/abc397",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Thermometer",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_a"
+    },
+    {
+      "id": "b",
+      "name": "Ticket Gate Log",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_b"
+    },
+    {
+      "id": "c",
+      "name": "Variety Split Easy",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_c"
+    },
+    {
+      "id": "d",
+      "name": "Cubes",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_d"
+    },
+    {
+      "id": "e",
+      "name": "Path Decomposition of a Tree",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_e"
+    },
+    {
+      "id": "f",
+      "name": "Variety Split Hard",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_f"
+    },
+    {
+      "id": "g",
+      "name": "Maximize Distance",
+      "url": "https://atcoder.jp/contests/abc397/tasks/abc397_g"
+    }
+  ]
+}

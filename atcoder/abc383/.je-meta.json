@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc383",
+  "contest_name": "Daiwa Securities Co. Ltd. Programming Contest 2024（AtCoder Beginner Contest 383）",
+  "url": "https://atcoder.jp/contests/abc383",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Humidifier 1",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_a"
+    },
+    {
+      "id": "b",
+      "name": "Humidifier 2",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_b"
+    },
+    {
+      "id": "c",
+      "name": "Humidifier 3",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_c"
+    },
+    {
+      "id": "d",
+      "name": "9 Divisors",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_d"
+    },
+    {
+      "id": "e",
+      "name": "Sum of Max Matching",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_e"
+    },
+    {
+      "id": "f",
+      "name": "Diversity",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_f"
+    },
+    {
+      "id": "g",
+      "name": "Bar Cover",
+      "url": "https://atcoder.jp/contests/abc383/tasks/abc383_g"
+    }
+  ]
+}

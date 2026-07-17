@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1791",
+  "contest_name": "1791",
+  "url": "https://codeforces.com/contest/1791",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Codeforces Checking",
+      "url": "https://codeforces.com/contest/1791/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Following Directions",
+      "url": "https://codeforces.com/contest/1791/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Prepend and Append",
+      "url": "https://codeforces.com/contest/1791/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Distinct Split",
+      "url": "https://codeforces.com/contest/1791/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Negatives and Positives",
+      "url": "https://codeforces.com/contest/1791/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Range Update Point Query",
+      "url": "https://codeforces.com/contest/1791/problem/F"
+    },
+    {
+      "id": "g1",
+      "name": "Teleporters (Easy Version)",
+      "url": "https://codeforces.com/contest/1791/problem/G1"
+    },
+    {
+      "id": "g2",
+      "name": "Teleporters (Hard Version)",
+      "url": "https://codeforces.com/contest/1791/problem/G2"
+    }
+  ]
+}
