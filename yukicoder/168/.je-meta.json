@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "168",
+  "contest_name": "yukicoder contest 166",
+  "url": "https://yukicoder.me/contests/168",
+  "tasks": [
+    {
+      "id": "525",
+      "name": "二度寝の季節",
+      "url": "https://yukicoder.me/problems/no/525"
+    },
+    {
+      "id": "526",
+      "name": "フィボナッチ数列の第N項をMで割った余りを求める",
+      "url": "https://yukicoder.me/problems/no/526"
+    },
+    {
+      "id": "527",
+      "name": "ナップサック容量問題",
+      "url": "https://yukicoder.me/problems/no/527"
+    },
+    {
+      "id": "528",
+      "name": "10^9と10^9+7と回文",
+      "url": "https://yukicoder.me/problems/no/528"
+    },
+    {
+      "id": "529",
+      "name": "帰省ラッシュ",
+      "url": "https://yukicoder.me/problems/no/529"
+    }
+  ]
+}

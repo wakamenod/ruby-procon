@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2094",
+  "contest_name": "Codeforces Round 1017 (Div. 4)",
+  "url": "https://codeforces.com/contest/2094",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Trippi Troppi",
+      "url": "https://codeforces.com/contest/2094/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Bobritto Bandito",
+      "url": "https://codeforces.com/contest/2094/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Brr Brrr Patapim",
+      "url": "https://codeforces.com/contest/2094/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Tung Tung Sahur",
+      "url": "https://codeforces.com/contest/2094/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Boneca Ambalabu",
+      "url": "https://codeforces.com/contest/2094/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Trulimero Trulicina",
+      "url": "https://codeforces.com/contest/2094/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Chimpanzini Bananini",
+      "url": "https://codeforces.com/contest/2094/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "La Vaca Saturno Saturnita",
+      "url": "https://codeforces.com/contest/2094/problem/H"
+    }
+  ]
+}

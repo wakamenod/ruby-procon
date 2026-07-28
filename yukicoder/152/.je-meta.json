@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "152",
+  "contest_name": "yukicoder contest 152",
+  "url": "https://yukicoder.me/contests/152",
+  "tasks": [
+    {
+      "id": "436",
+      "name": "ccw",
+      "url": "https://yukicoder.me/problems/no/436"
+    },
+    {
+      "id": "437",
+      "name": "cwwゲーム",
+      "url": "https://yukicoder.me/problems/no/437"
+    },
+    {
+      "id": "438",
+      "name": "Cwwプログラミング入門",
+      "url": "https://yukicoder.me/problems/no/438"
+    },
+    {
+      "id": "439",
+      "name": "チワワのなる木",
+      "url": "https://yukicoder.me/problems/no/439"
+    },
+    {
+      "id": "440",
+      "name": "2次元チワワ問題",
+      "url": "https://yukicoder.me/problems/no/440"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1985",
+  "contest_name": "Codeforces Round 952 (Div. 4)",
+  "url": "https://codeforces.com/contest/1985",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Creating Words",
+      "url": "https://codeforces.com/contest/1985/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Maximum Multiple Sum",
+      "url": "https://codeforces.com/contest/1985/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Good Prefixes",
+      "url": "https://codeforces.com/contest/1985/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Manhattan Circle",
+      "url": "https://codeforces.com/contest/1985/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Secret Box",
+      "url": "https://codeforces.com/contest/1985/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Final Boss",
+      "url": "https://codeforces.com/contest/1985/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "D-Function",
+      "url": "https://codeforces.com/contest/1985/problem/G"
+    },
+    {
+      "id": "h1",
+      "name": "Maximize the Largest Component (Easy Version)",
+      "url": "https://codeforces.com/contest/1985/problem/H1"
+    },
+    {
+      "id": "h2",
+      "name": "Maximize the Largest Component (Hard Version)",
+      "url": "https://codeforces.com/contest/1985/problem/H2"
+    }
+  ]
+}

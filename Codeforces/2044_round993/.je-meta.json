@@ -1,0 +1,53 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2044",
+  "contest_name": "Codeforces Round 993 (Div. 4)",
+  "url": "https://codeforces.com/contest/2044",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Easy Problem",
+      "url": "https://codeforces.com/contest/2044/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Normal Problem",
+      "url": "https://codeforces.com/contest/2044/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Hard Problem",
+      "url": "https://codeforces.com/contest/2044/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Harder Problem",
+      "url": "https://codeforces.com/contest/2044/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Insane Problem",
+      "url": "https://codeforces.com/contest/2044/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Easy Demon Problem",
+      "url": "https://codeforces.com/contest/2044/problem/F"
+    },
+    {
+      "id": "g1",
+      "name": "Medium Demon Problem (easy version)",
+      "url": "https://codeforces.com/contest/2044/problem/G1"
+    },
+    {
+      "id": "g2",
+      "name": "Medium Demon Problem (hard version)",
+      "url": "https://codeforces.com/contest/2044/problem/G2"
+    },
+    {
+      "id": "h",
+      "name": "Hard Demon Problem",
+      "url": "https://codeforces.com/contest/2044/problem/H"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "145",
+  "contest_name": "yukicoder contest 145",
+  "url": "https://yukicoder.me/contests/145",
+  "tasks": [
+    {
+      "id": "405",
+      "name": "ローマ数字の腕時計",
+      "url": "https://yukicoder.me/problems/no/405"
+    },
+    {
+      "id": "406",
+      "name": "鴨等間隔の法則",
+      "url": "https://yukicoder.me/problems/no/406"
+    },
+    {
+      "id": "407",
+      "name": "鴨等素数間隔列の数え上げ",
+      "url": "https://yukicoder.me/problems/no/407"
+    },
+    {
+      "id": "408",
+      "name": "五輪ピック",
+      "url": "https://yukicoder.me/problems/no/408"
+    },
+    {
+      "id": "409",
+      "name": "ダイエット",
+      "url": "https://yukicoder.me/problems/no/409"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1999",
+  "contest_name": "Codeforces Round 964 (Div. 4)",
+  "url": "https://codeforces.com/contest/1999",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "A+B Again?",
+      "url": "https://codeforces.com/contest/1999/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Card Game",
+      "url": "https://codeforces.com/contest/1999/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Showering",
+      "url": "https://codeforces.com/contest/1999/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Slavic's Exam",
+      "url": "https://codeforces.com/contest/1999/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Triple Operations",
+      "url": "https://codeforces.com/contest/1999/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Expected Median",
+      "url": "https://codeforces.com/contest/1999/problem/F"
+    },
+    {
+      "id": "g1",
+      "name": "Ruler (easy version)",
+      "url": "https://codeforces.com/contest/1999/problem/G1"
+    },
+    {
+      "id": "g2",
+      "name": "Ruler (hard version)",
+      "url": "https://codeforces.com/contest/1999/problem/G2"
+    }
+  ]
+}

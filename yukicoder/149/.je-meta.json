@@ -1,0 +1,28 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "149",
+  "contest_name": "yukicoder contest 149",
+  "url": "https://yukicoder.me/contests/149",
+  "tasks": [
+    {
+      "id": "423",
+      "name": "ハムスター語初級（数詞）",
+      "url": "https://yukicoder.me/problems/no/423"
+    },
+    {
+      "id": "424",
+      "name": "立体迷路",
+      "url": "https://yukicoder.me/problems/no/424"
+    },
+    {
+      "id": "425",
+      "name": "ジャンケンの必勝法",
+      "url": "https://yukicoder.me/problems/no/425"
+    },
+    {
+      "id": "426",
+      "name": "往復漸化式",
+      "url": "https://yukicoder.me/problems/no/426"
+    }
+  ]
+}

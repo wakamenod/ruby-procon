@@ -1,0 +1,53 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2065",
+  "contest_name": "Codeforces Round 1003 (Div. 4)",
+  "url": "https://codeforces.com/contest/2065",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Skibidus and Amog'u",
+      "url": "https://codeforces.com/contest/2065/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Skibidus and Ohio",
+      "url": "https://codeforces.com/contest/2065/problem/B"
+    },
+    {
+      "id": "c1",
+      "name": "Skibidus and Fanum Tax (easy version)",
+      "url": "https://codeforces.com/contest/2065/problem/C1"
+    },
+    {
+      "id": "c2",
+      "name": "Skibidus and Fanum Tax (hard version)",
+      "url": "https://codeforces.com/contest/2065/problem/C2"
+    },
+    {
+      "id": "d",
+      "name": "Skibidus and Sigma",
+      "url": "https://codeforces.com/contest/2065/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Skibidus and Rizz",
+      "url": "https://codeforces.com/contest/2065/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Skibidus and Slay",
+      "url": "https://codeforces.com/contest/2065/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Skibidus and Capping",
+      "url": "https://codeforces.com/contest/2065/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "Bro Thinks He's Him",
+      "url": "https://codeforces.com/contest/2065/problem/H"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "164",
+  "contest_name": "yukicoder contest 162",
+  "url": "https://yukicoder.me/contests/164",
+  "tasks": [
+    {
+      "id": "508",
+      "name": "超ゆとり教育",
+      "url": "https://yukicoder.me/problems/no/508"
+    },
+    {
+      "id": "509",
+      "name": "塗りつぶしツール",
+      "url": "https://yukicoder.me/problems/no/509"
+    },
+    {
+      "id": "510",
+      "name": "二次漸化式",
+      "url": "https://yukicoder.me/problems/no/510"
+    },
+    {
+      "id": "511",
+      "name": "落ちゲー 〜手作業のぬくもり〜",
+      "url": "https://yukicoder.me/problems/no/511"
+    }
+  ]
+}

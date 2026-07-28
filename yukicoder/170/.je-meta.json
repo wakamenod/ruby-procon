@@ -1,0 +1,38 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "170",
+  "contest_name": "yukicoder contest 168",
+  "url": "https://yukicoder.me/contests/170",
+  "tasks": [
+    {
+      "id": "536",
+      "name": "人工知能",
+      "url": "https://yukicoder.me/problems/no/536"
+    },
+    {
+      "id": "537",
+      "name": "ユーザーID",
+      "url": "https://yukicoder.me/problems/no/537"
+    },
+    {
+      "id": "538",
+      "name": "N.G.S.",
+      "url": "https://yukicoder.me/problems/no/538"
+    },
+    {
+      "id": "539",
+      "name": "インクリメント",
+      "url": "https://yukicoder.me/problems/no/539"
+    },
+    {
+      "id": "540",
+      "name": "格子点と経路",
+      "url": "https://yukicoder.me/problems/no/540"
+    },
+    {
+      "id": "541",
+      "name": "3 x N グリッド上のサイクルの個数",
+      "url": "https://yukicoder.me/problems/no/541"
+    }
+  ]
+}

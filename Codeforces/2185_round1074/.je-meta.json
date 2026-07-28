@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2185",
+  "contest_name": "Codeforces Round 1074 (Div. 4)",
+  "url": "https://codeforces.com/contest/2185",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Perfect Root",
+      "url": "https://codeforces.com/contest/2185/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Prefix Max",
+      "url": "https://codeforces.com/contest/2185/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Shifted MEX",
+      "url": "https://codeforces.com/contest/2185/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "OutOfMemoryError",
+      "url": "https://codeforces.com/contest/2185/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "The Robotic Rush",
+      "url": "https://codeforces.com/contest/2185/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "BattleCows",
+      "url": "https://codeforces.com/contest/2185/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Mixing MEXes",
+      "url": "https://codeforces.com/contest/2185/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "BattleCows 2",
+      "url": "https://codeforces.com/contest/2185/problem/H"
+    }
+  ]
+}

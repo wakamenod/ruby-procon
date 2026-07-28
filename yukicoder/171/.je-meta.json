@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "171",
+  "contest_name": "yukicoder contest 169",
+  "url": "https://yukicoder.me/contests/171",
+  "tasks": [
+    {
+      "id": "542",
+      "name": "１円玉と５円玉",
+      "url": "https://yukicoder.me/problems/no/542"
+    },
+    {
+      "id": "543",
+      "name": "命題",
+      "url": "https://yukicoder.me/problems/no/543"
+    },
+    {
+      "id": "544",
+      "name": "Delete 7",
+      "url": "https://yukicoder.me/problems/no/544"
+    },
+    {
+      "id": "545",
+      "name": "ママの大事な二人の子供",
+      "url": "https://yukicoder.me/problems/no/545"
+    },
+    {
+      "id": "546",
+      "name": "オンリー・ワン",
+      "url": "https://yukicoder.me/problems/no/546"
+    }
+  ]
+}

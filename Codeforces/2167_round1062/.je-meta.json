@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2167",
+  "contest_name": "Codeforces Round 1062 (Div. 4)",
+  "url": "https://codeforces.com/contest/2167",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Square?",
+      "url": "https://codeforces.com/contest/2167/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Your Name",
+      "url": "https://codeforces.com/contest/2167/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Isamatdin and His Magic Wand!",
+      "url": "https://codeforces.com/contest/2167/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Yet Another Array Problem",
+      "url": "https://codeforces.com/contest/2167/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "khba Loves to Sleep!",
+      "url": "https://codeforces.com/contest/2167/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Tree, TREE!!!",
+      "url": "https://codeforces.com/contest/2167/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Mukhammadali and the Smooth Array",
+      "url": "https://codeforces.com/contest/2167/problem/G"
+    }
+  ]
+}

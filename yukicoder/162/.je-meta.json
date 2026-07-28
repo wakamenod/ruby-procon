@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "162",
+  "contest_name": "yukicoder contest 160",
+  "url": "https://yukicoder.me/contests/162",
+  "tasks": [
+    {
+      "id": "499",
+      "name": "7進数変換",
+      "url": "https://yukicoder.me/problems/no/499"
+    },
+    {
+      "id": "500",
+      "name": "階乗電卓",
+      "url": "https://yukicoder.me/problems/no/500"
+    },
+    {
+      "id": "501",
+      "name": "穴と文字列",
+      "url": "https://yukicoder.me/problems/no/501"
+    },
+    {
+      "id": "502",
+      "name": "階乗を計算するだけ",
+      "url": "https://yukicoder.me/problems/no/502"
+    },
+    {
+      "id": "503",
+      "name": "配列コレクション",
+      "url": "https://yukicoder.me/problems/no/503"
+    }
+  ]
+}

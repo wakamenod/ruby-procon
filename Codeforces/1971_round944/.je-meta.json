@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1971",
+  "contest_name": "Codeforces Round 944 (Div. 4)",
+  "url": "https://codeforces.com/contest/1971",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "My First Sorting Problem",
+      "url": "https://codeforces.com/contest/1971/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Different String",
+      "url": "https://codeforces.com/contest/1971/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Clock and Strings",
+      "url": "https://codeforces.com/contest/1971/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Binary Cut",
+      "url": "https://codeforces.com/contest/1971/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Find the Car",
+      "url": "https://codeforces.com/contest/1971/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Circle Perimeter",
+      "url": "https://codeforces.com/contest/1971/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "XOUR",
+      "url": "https://codeforces.com/contest/1971/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "±1",
+      "url": "https://codeforces.com/contest/1971/problem/H"
+    }
+  ]
+}

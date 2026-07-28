@@ -1,0 +1,38 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "174",
+  "contest_name": "yukicoder contest 172",
+  "url": "https://yukicoder.me/contests/174",
+  "tasks": [
+    {
+      "id": "558",
+      "name": "575検出するやつ",
+      "url": "https://yukicoder.me/problems/no/558"
+    },
+    {
+      "id": "559",
+      "name": "swapAB列",
+      "url": "https://yukicoder.me/problems/no/559"
+    },
+    {
+      "id": "560",
+      "name": "ふしぎなナップサック",
+      "url": "https://yukicoder.me/problems/no/560"
+    },
+    {
+      "id": "561",
+      "name": "東京と京都",
+      "url": "https://yukicoder.me/problems/no/561"
+    },
+    {
+      "id": "562",
+      "name": "超高速一人かるた small",
+      "url": "https://yukicoder.me/problems/no/562"
+    },
+    {
+      "id": "563",
+      "name": "超高速一人かるた large",
+      "url": "https://yukicoder.me/problems/no/563"
+    }
+  ]
+}

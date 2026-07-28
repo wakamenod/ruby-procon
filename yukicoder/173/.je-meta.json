@@ -1,0 +1,38 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "173",
+  "contest_name": "yukicoder contest 171",
+  "url": "https://yukicoder.me/contests/173",
+  "tasks": [
+    {
+      "id": "552",
+      "name": "十分簡単な星1の問題",
+      "url": "https://yukicoder.me/problems/no/552"
+    },
+    {
+      "id": "553",
+      "name": "AlphaCoder Rating",
+      "url": "https://yukicoder.me/problems/no/553"
+    },
+    {
+      "id": "554",
+      "name": "recurrence formula",
+      "url": "https://yukicoder.me/problems/no/554"
+    },
+    {
+      "id": "555",
+      "name": "世界史のレポート",
+      "url": "https://yukicoder.me/problems/no/555"
+    },
+    {
+      "id": "556",
+      "name": "仁義なきサルたち",
+      "url": "https://yukicoder.me/problems/no/556"
+    },
+    {
+      "id": "557",
+      "name": "点対称",
+      "url": "https://yukicoder.me/problems/no/557"
+    }
+  ]
+}

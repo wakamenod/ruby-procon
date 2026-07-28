@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2218",
+  "contest_name": "Codeforces Round 1090 (Div. 4)",
+  "url": "https://codeforces.com/contest/2218",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "The 67th Integer Problem",
+      "url": "https://codeforces.com/contest/2218/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "The 67th 6-7 Integer Problem",
+      "url": "https://codeforces.com/contest/2218/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "The 67th Permutation Problem",
+      "url": "https://codeforces.com/contest/2218/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "The 67th OEIS Problem",
+      "url": "https://codeforces.com/contest/2218/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "The 67th XOR Problem",
+      "url": "https://codeforces.com/contest/2218/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "The 67th Tree Problem",
+      "url": "https://codeforces.com/contest/2218/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "The 67th Iteration of \"Counting is Fun\"",
+      "url": "https://codeforces.com/contest/2218/problem/G"
+    }
+  ]
+}

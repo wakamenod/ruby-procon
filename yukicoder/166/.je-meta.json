@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "166",
+  "contest_name": "yukicoder contest 164",
+  "url": "https://yukicoder.me/contests/166",
+  "tasks": [
+    {
+      "id": "516",
+      "name": "赤と青の風船",
+      "url": "https://yukicoder.me/problems/no/516"
+    },
+    {
+      "id": "517",
+      "name": "壊れたアクセサリー",
+      "url": "https://yukicoder.me/problems/no/517"
+    },
+    {
+      "id": "518",
+      "name": "ローマ数字の和",
+      "url": "https://yukicoder.me/problems/no/518"
+    },
+    {
+      "id": "519",
+      "name": "アイドルユニット",
+      "url": "https://yukicoder.me/problems/no/519"
+    },
+    {
+      "id": "520",
+      "name": "プロジェクトオイラーへの招待",
+      "url": "https://yukicoder.me/problems/no/520"
+    }
+  ]
+}

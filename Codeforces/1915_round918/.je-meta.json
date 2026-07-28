@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1915",
+  "contest_name": "Codeforces Round 918 (Div. 4)",
+  "url": "https://codeforces.com/contest/1915",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Odd One Out",
+      "url": "https://codeforces.com/contest/1915/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Not Quite Latin Square",
+      "url": "https://codeforces.com/contest/1915/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Can I Square?",
+      "url": "https://codeforces.com/contest/1915/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Unnatural Language Processing",
+      "url": "https://codeforces.com/contest/1915/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Romantic Glasses",
+      "url": "https://codeforces.com/contest/1915/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Greetings",
+      "url": "https://codeforces.com/contest/1915/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Bicycles",
+      "url": "https://codeforces.com/contest/1915/problem/G"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1926",
+  "contest_name": "Codeforces Round 928 (Div. 4)",
+  "url": "https://codeforces.com/contest/1926",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Vlad and the Best of Five",
+      "url": "https://codeforces.com/contest/1926/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Vlad and Shapes",
+      "url": "https://codeforces.com/contest/1926/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Vlad and a Sum of Sum of Digits",
+      "url": "https://codeforces.com/contest/1926/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Vlad and Division",
+      "url": "https://codeforces.com/contest/1926/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Vlad and an Odd Ordering",
+      "url": "https://codeforces.com/contest/1926/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Vlad and Avoiding X",
+      "url": "https://codeforces.com/contest/1926/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Vlad and Trouble at MIT",
+      "url": "https://codeforces.com/contest/1926/problem/G"
+    }
+  ]
+}

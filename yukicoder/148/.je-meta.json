@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "148",
+  "contest_name": "yukicoder contest 148",
+  "url": "https://yukicoder.me/contests/148",
+  "tasks": [
+    {
+      "id": "418",
+      "name": "ミンミンゼミ",
+      "url": "https://yukicoder.me/problems/no/418"
+    },
+    {
+      "id": "419",
+      "name": "直角三角形",
+      "url": "https://yukicoder.me/problems/no/419"
+    },
+    {
+      "id": "420",
+      "name": "mod2漸化式",
+      "url": "https://yukicoder.me/problems/no/420"
+    },
+    {
+      "id": "421",
+      "name": "しろくろチョコレート",
+      "url": "https://yukicoder.me/problems/no/421"
+    },
+    {
+      "id": "422",
+      "name": "文字列変更 (Hard)",
+      "url": "https://yukicoder.me/problems/no/422"
+    }
+  ]
+}

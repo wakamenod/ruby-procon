@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1950",
+  "contest_name": "Codeforces Round 937 (Div. 4)",
+  "url": "https://codeforces.com/contest/1950",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Stair, Peak, or Neither?",
+      "url": "https://codeforces.com/contest/1950/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Upscaling",
+      "url": "https://codeforces.com/contest/1950/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Clock Conversion",
+      "url": "https://codeforces.com/contest/1950/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Product of Binary Decimals",
+      "url": "https://codeforces.com/contest/1950/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Nearly Shortest Repeating Substring",
+      "url": "https://codeforces.com/contest/1950/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "0, 1, 2, Tree!",
+      "url": "https://codeforces.com/contest/1950/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Shuffling Songs",
+      "url": "https://codeforces.com/contest/1950/problem/G"
+    }
+  ]
+}

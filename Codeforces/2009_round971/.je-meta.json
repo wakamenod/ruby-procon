@@ -1,0 +1,53 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2009",
+  "contest_name": "Codeforces Round 971 (Div. 4)",
+  "url": "https://codeforces.com/contest/2009",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Minimize!",
+      "url": "https://codeforces.com/contest/2009/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "osu!mania",
+      "url": "https://codeforces.com/contest/2009/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "The Legend of Freya the Frog",
+      "url": "https://codeforces.com/contest/2009/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Satyam and Counting",
+      "url": "https://codeforces.com/contest/2009/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Klee's SUPER DUPER LARGE Array!!!",
+      "url": "https://codeforces.com/contest/2009/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Firefly's Queries",
+      "url": "https://codeforces.com/contest/2009/problem/F"
+    },
+    {
+      "id": "g1",
+      "name": "Yunli's Subarray Queries (easy version)",
+      "url": "https://codeforces.com/contest/2009/problem/G1"
+    },
+    {
+      "id": "g2",
+      "name": "Yunli's Subarray Queries (hard version)",
+      "url": "https://codeforces.com/contest/2009/problem/G2"
+    },
+    {
+      "id": "g3",
+      "name": "Yunli's Subarray Queries (extreme version)",
+      "url": "https://codeforces.com/contest/2009/problem/G3"
+    }
+  ]
+}

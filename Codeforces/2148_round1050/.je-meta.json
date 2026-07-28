@@ -1,0 +1,43 @@
+{
+  "judge": "codeforces",
+  "contest_id": "2148",
+  "contest_name": "Codeforces Round 1050 (Div. 4)",
+  "url": "https://codeforces.com/contest/2148",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Sublime Sequence",
+      "url": "https://codeforces.com/contest/2148/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Lasers",
+      "url": "https://codeforces.com/contest/2148/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Pacer",
+      "url": "https://codeforces.com/contest/2148/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Destruction of the Dandelion Fields",
+      "url": "https://codeforces.com/contest/2148/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Split",
+      "url": "https://codeforces.com/contest/2148/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Gravity Falls",
+      "url": "https://codeforces.com/contest/2148/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "Farmer John's Last Wish",
+      "url": "https://codeforces.com/contest/2148/problem/G"
+    }
+  ]
+}

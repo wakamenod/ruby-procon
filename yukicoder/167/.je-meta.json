@@ -1,0 +1,28 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "167",
+  "contest_name": "yukicoder contest 165",
+  "url": "https://yukicoder.me/contests/167",
+  "tasks": [
+    {
+      "id": "521",
+      "name": "Cheeses and a Mousetrap(チーズとネズミ捕り)",
+      "url": "https://yukicoder.me/problems/no/521"
+    },
+    {
+      "id": "522",
+      "name": "Make Test Cases(テストケースを作る)",
+      "url": "https://yukicoder.me/problems/no/522"
+    },
+    {
+      "id": "523",
+      "name": "LED",
+      "url": "https://yukicoder.me/problems/no/523"
+    },
+    {
+      "id": "524",
+      "name": "コインゲーム",
+      "url": "https://yukicoder.me/problems/no/524"
+    }
+  ]
+}

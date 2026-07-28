@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1850",
+  "contest_name": "Codeforces Round 886 (Div. 4)",
+  "url": "https://codeforces.com/contest/1850",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "To My Critics",
+      "url": "https://codeforces.com/contest/1850/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Ten Words of Wisdom",
+      "url": "https://codeforces.com/contest/1850/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Word on the Paper",
+      "url": "https://codeforces.com/contest/1850/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "Balanced Round",
+      "url": "https://codeforces.com/contest/1850/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Cardboard for Pictures",
+      "url": "https://codeforces.com/contest/1850/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "We Were Both Children",
+      "url": "https://codeforces.com/contest/1850/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "The Morning Star",
+      "url": "https://codeforces.com/contest/1850/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "The Third Letter",
+      "url": "https://codeforces.com/contest/1850/problem/H"
+    }
+  ]
+}

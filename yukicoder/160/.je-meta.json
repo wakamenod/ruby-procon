@@ -1,0 +1,33 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "160",
+  "contest_name": "yukicoder contest 159",
+  "url": "https://yukicoder.me/contests/160",
+  "tasks": [
+    {
+      "id": "494",
+      "name": "yukicoder",
+      "url": "https://yukicoder.me/problems/no/494"
+    },
+    {
+      "id": "495",
+      "name": "(^^*) Easy",
+      "url": "https://yukicoder.me/problems/no/495"
+    },
+    {
+      "id": "496",
+      "name": "ワープクリスタル (給料日前編)",
+      "url": "https://yukicoder.me/problems/no/496"
+    },
+    {
+      "id": "497",
+      "name": "入れ子の箱",
+      "url": "https://yukicoder.me/problems/no/497"
+    },
+    {
+      "id": "498",
+      "name": "ワープクリスタル (給料日編)",
+      "url": "https://yukicoder.me/problems/no/498"
+    }
+  ]
+}

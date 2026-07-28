@@ -1,0 +1,48 @@
+{
+  "judge": "codeforces",
+  "contest_id": "1873",
+  "contest_name": "Codeforces Round 898 (Div. 4)",
+  "url": "https://codeforces.com/contest/1873",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Short Sort",
+      "url": "https://codeforces.com/contest/1873/problem/A"
+    },
+    {
+      "id": "b",
+      "name": "Good Kid",
+      "url": "https://codeforces.com/contest/1873/problem/B"
+    },
+    {
+      "id": "c",
+      "name": "Target Practice",
+      "url": "https://codeforces.com/contest/1873/problem/C"
+    },
+    {
+      "id": "d",
+      "name": "1D Eraser",
+      "url": "https://codeforces.com/contest/1873/problem/D"
+    },
+    {
+      "id": "e",
+      "name": "Building an Aquarium",
+      "url": "https://codeforces.com/contest/1873/problem/E"
+    },
+    {
+      "id": "f",
+      "name": "Money Trees",
+      "url": "https://codeforces.com/contest/1873/problem/F"
+    },
+    {
+      "id": "g",
+      "name": "ABBC or BACB",
+      "url": "https://codeforces.com/contest/1873/problem/G"
+    },
+    {
+      "id": "h",
+      "name": "Mad City",
+      "url": "https://codeforces.com/contest/1873/problem/H"
+    }
+  ]
+}

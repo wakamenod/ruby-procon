@@ -1,0 +1,28 @@
+{
+  "judge": "yukicoder",
+  "contest_id": "155",
+  "contest_name": "yukicoder contest 155",
+  "url": "https://yukicoder.me/contests/155",
+  "tasks": [
+    {
+      "id": "476",
+      "name": "正しくない平均",
+      "url": "https://yukicoder.me/problems/no/476"
+    },
+    {
+      "id": "477",
+      "name": "MVP",
+      "url": "https://yukicoder.me/problems/no/477"
+    },
+    {
+      "id": "478",
+      "name": "一般門松列列",
+      "url": "https://yukicoder.me/problems/no/478"
+    },
+    {
+      "id": "479",
+      "name": "頂点は要らない",
+      "url": "https://yukicoder.me/problems/no/479"
+    }
+  ]
+}
