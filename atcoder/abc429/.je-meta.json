@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc429",
+  "contest_name": "Polaris.AI Programming Contest 2025（AtCoder Beginner Contest 429）",
+  "url": "https://atcoder.jp/contests/abc429",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Too Many Requests",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_a"
+    },
+    {
+      "id": "b",
+      "name": "N - 1",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_b"
+    },
+    {
+      "id": "c",
+      "name": "Odd One Subsequence",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_c"
+    },
+    {
+      "id": "d",
+      "name": "On AtCoder Conference",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_d"
+    },
+    {
+      "id": "e",
+      "name": "Hit and Away",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_e"
+    },
+    {
+      "id": "f",
+      "name": "Shortest Path Query",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_f"
+    },
+    {
+      "id": "g",
+      "name": "Sum of Pow of Mod of Linear",
+      "url": "https://atcoder.jp/contests/abc429/tasks/abc429_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc420",
+  "contest_name": "AtCoder Beginner Contest 420",
+  "url": "https://atcoder.jp/contests/abc420",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "What month is it?",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_a"
+    },
+    {
+      "id": "b",
+      "name": "Most Minority",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_b"
+    },
+    {
+      "id": "c",
+      "name": "Sum of Min Query",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_c"
+    },
+    {
+      "id": "d",
+      "name": "Toggle Maze",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_d"
+    },
+    {
+      "id": "e",
+      "name": "Reachability Query",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_e"
+    },
+    {
+      "id": "f",
+      "name": "kirinuki",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_f"
+    },
+    {
+      "id": "g",
+      "name": "sqrt(n²+n+X)",
+      "url": "https://atcoder.jp/contests/abc420/tasks/abc420_g"
+    }
+  ]
+}

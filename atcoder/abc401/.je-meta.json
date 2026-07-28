@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc401",
+  "contest_name": "AtCoder Beginner Contest 401",
+  "url": "https://atcoder.jp/contests/abc401",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Status Code",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_a"
+    },
+    {
+      "id": "b",
+      "name": "Unauthorized",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_b"
+    },
+    {
+      "id": "c",
+      "name": "K-bonacci",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_c"
+    },
+    {
+      "id": "d",
+      "name": "Logical Filling",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_d"
+    },
+    {
+      "id": "e",
+      "name": "Reachable Set",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_e"
+    },
+    {
+      "id": "f",
+      "name": "Add One Edge 3",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_f"
+    },
+    {
+      "id": "g",
+      "name": "Push Simultaneously",
+      "url": "https://atcoder.jp/contests/abc401/tasks/abc401_g"
+    }
+  ]
+}

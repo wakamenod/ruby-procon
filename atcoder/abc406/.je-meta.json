@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc406",
+  "contest_name": "Panasonic Programming Contest 2025（AtCoder Beginner Contest 406）",
+  "url": "https://atcoder.jp/contests/abc406",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Not Acceptable",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_a"
+    },
+    {
+      "id": "b",
+      "name": "Product Calculator",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_b"
+    },
+    {
+      "id": "c",
+      "name": "~",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_c"
+    },
+    {
+      "id": "d",
+      "name": "Garbage Removal",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_d"
+    },
+    {
+      "id": "e",
+      "name": "Popcount Sum 3",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_e"
+    },
+    {
+      "id": "f",
+      "name": "Compare Tree Weights",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_f"
+    },
+    {
+      "id": "g",
+      "name": "Travelling Salesman Problem",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_g"
+    }
+  ]
+}

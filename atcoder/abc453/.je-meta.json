@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc453",
+  "contest_name": "AtCoder Beginner Contest 453",
+  "url": "https://atcoder.jp/contests/abc453",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Trimo",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_a"
+    },
+    {
+      "id": "b",
+      "name": "Sensor Data Logging",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_b"
+    },
+    {
+      "id": "c",
+      "name": "Sneaking Glances",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_c"
+    },
+    {
+      "id": "d",
+      "name": "Go Straight",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_d"
+    },
+    {
+      "id": "e",
+      "name": "Team Division",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_e"
+    },
+    {
+      "id": "f",
+      "name": "Avoid Division",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_f"
+    },
+    {
+      "id": "g",
+      "name": "Copy Query",
+      "url": "https://atcoder.jp/contests/abc453/tasks/abc453_g"
+    }
+  ]
+}

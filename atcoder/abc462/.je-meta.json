@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc462",
+  "contest_name": "CodeQUEEN 2026",
+  "url": "https://atcoder.jp/contests/abc462",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Secret Numbers",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_a"
+    },
+    {
+      "id": "b",
+      "name": "Gift",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_b"
+    },
+    {
+      "id": "c",
+      "name": "Not Covered Points",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_c"
+    },
+    {
+      "id": "d",
+      "name": "Accomplice",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_d"
+    },
+    {
+      "id": "e",
+      "name": "Alternating Costs",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_e"
+    },
+    {
+      "id": "f",
+      "name": "More ABC",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_f"
+    },
+    {
+      "id": "g",
+      "name": "Completely Wrong",
+      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc428",
+  "contest_name": "AtCoder Beginner Contest 428",
+  "url": "https://atcoder.jp/contests/abc428",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Grandma's Footsteps",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_a"
+    },
+    {
+      "id": "b",
+      "name": "Most Frequent Substrings",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_b"
+    },
+    {
+      "id": "c",
+      "name": "Brackets Stack Query",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_c"
+    },
+    {
+      "id": "d",
+      "name": "183184",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_d"
+    },
+    {
+      "id": "e",
+      "name": "Farthest Vertex",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_e"
+    },
+    {
+      "id": "f",
+      "name": "Pyramid Alignment",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_f"
+    },
+    {
+      "id": "g",
+      "name": "Necklace",
+      "url": "https://atcoder.jp/contests/abc428/tasks/abc428_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc434",
+  "contest_name": "Ｓｋｙ Inc, Programming Contest 2025 (AtCoder Beginner Contest 434)",
+  "url": "https://atcoder.jp/contests/abc434",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Balloon Trip",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_a"
+    },
+    {
+      "id": "b",
+      "name": "Bird Watching",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_b"
+    },
+    {
+      "id": "c",
+      "name": "Flapping Takahashi",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_c"
+    },
+    {
+      "id": "d",
+      "name": "Clouds",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_d"
+    },
+    {
+      "id": "e",
+      "name": "Distribute Bunnies",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_e"
+    },
+    {
+      "id": "f",
+      "name": "Concat (2nd)",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_f"
+    },
+    {
+      "id": "g",
+      "name": "Keyboard",
+      "url": "https://atcoder.jp/contests/abc434/tasks/abc434_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc415",
+  "contest_name": "Japan Registry Services (JPRS) Programming Contest 2025#2 (AtCoder Beginner Contest 415)",
+  "url": "https://atcoder.jp/contests/abc415",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Unsupported Type",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_a"
+    },
+    {
+      "id": "b",
+      "name": "Pick Two",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_b"
+    },
+    {
+      "id": "c",
+      "name": "Mixture",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_c"
+    },
+    {
+      "id": "d",
+      "name": "Get Many Stickers",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_d"
+    },
+    {
+      "id": "e",
+      "name": "Hungry Takahashi",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_e"
+    },
+    {
+      "id": "f",
+      "name": "Max Combo",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_f"
+    },
+    {
+      "id": "g",
+      "name": "Get Many Cola",
+      "url": "https://atcoder.jp/contests/abc415/tasks/abc415_g"
+    }
+  ]
+}

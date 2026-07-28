@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc399",
+  "contest_name": "AtCoder Beginner Contest 399",
+  "url": "https://atcoder.jp/contests/abc399",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Hamming Distance",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_a"
+    },
+    {
+      "id": "b",
+      "name": "Ranking with Ties",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_b"
+    },
+    {
+      "id": "c",
+      "name": "Make it Forest",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_c"
+    },
+    {
+      "id": "d",
+      "name": "Switch Seats",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_d"
+    },
+    {
+      "id": "e",
+      "name": "Replace",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_e"
+    },
+    {
+      "id": "f",
+      "name": "Range Power Sum",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_f"
+    },
+    {
+      "id": "g",
+      "name": "Colorful Spanning Tree",
+      "url": "https://atcoder.jp/contests/abc399/tasks/abc399_g"
+    }
+  ]
+}

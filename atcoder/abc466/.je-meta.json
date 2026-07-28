@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc466",
+  "contest_name": "AtCoder Beginner Contest 466",
+  "url": "https://atcoder.jp/contests/abc466",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Compromise",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_a"
+    },
+    {
+      "id": "b",
+      "name": "Representative Balls",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_b"
+    },
+    {
+      "id": "c",
+      "name": "Count Close Pairs",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_c"
+    },
+    {
+      "id": "d",
+      "name": "Placing Rooks",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_d"
+    },
+    {
+      "id": "e",
+      "name": "Range Flip",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_e"
+    },
+    {
+      "id": "f",
+      "name": "Many Mod Calculation",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_f"
+    },
+    {
+      "id": "g",
+      "name": "Segment Sum Constraints",
+      "url": "https://atcoder.jp/contests/abc466/tasks/abc466_g"
+    }
+  ]
+}

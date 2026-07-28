@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc444",
+  "contest_name": "AtCoder Beginner Contest 444",
+  "url": "https://atcoder.jp/contests/abc444",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Repdigit",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_a"
+    },
+    {
+      "id": "b",
+      "name": "Digit Sum",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_b"
+    },
+    {
+      "id": "c",
+      "name": "AtCoder Riko",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_c"
+    },
+    {
+      "id": "d",
+      "name": "Many Repunit Sum",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_d"
+    },
+    {
+      "id": "e",
+      "name": "Sparse Range",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_e"
+    },
+    {
+      "id": "f",
+      "name": "Half and Median",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_f"
+    },
+    {
+      "id": "g",
+      "name": "Kyoen",
+      "url": "https://atcoder.jp/contests/abc444/tasks/abc444_g"
+    }
+  ]
+}

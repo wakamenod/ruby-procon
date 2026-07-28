@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc418",
+  "contest_name": "AtCoder Beginner Contest 418",
+  "url": "https://atcoder.jp/contests/abc418",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "I'm a teapot",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_a"
+    },
+    {
+      "id": "b",
+      "name": "You're a teapot",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_b"
+    },
+    {
+      "id": "c",
+      "name": "Flush",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_c"
+    },
+    {
+      "id": "d",
+      "name": "XNOR Operation",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_d"
+    },
+    {
+      "id": "e",
+      "name": "Trapezium",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_e"
+    },
+    {
+      "id": "f",
+      "name": "We're teapots",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_f"
+    },
+    {
+      "id": "g",
+      "name": "Binary Operation",
+      "url": "https://atcoder.jp/contests/abc418/tasks/abc418_g"
+    }
+  ]
+}

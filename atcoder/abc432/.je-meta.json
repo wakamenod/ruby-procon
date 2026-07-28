@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc432",
+  "contest_name": "OMRON Corporation Programming Contest 2025 #2 (AtCoder Beginner Contest 432)",
+  "url": "https://atcoder.jp/contests/abc432",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Permute to Maximize",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_a"
+    },
+    {
+      "id": "b",
+      "name": "Permute to Minimize",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_b"
+    },
+    {
+      "id": "c",
+      "name": "Candy Tribulation",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_c"
+    },
+    {
+      "id": "d",
+      "name": "Suddenly, A Tempest",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_d"
+    },
+    {
+      "id": "e",
+      "name": "Clamp",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_e"
+    },
+    {
+      "id": "f",
+      "name": "Candy Redistribution",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_f"
+    },
+    {
+      "id": "g",
+      "name": "Sum of Binom(A, B)",
+      "url": "https://atcoder.jp/contests/abc432/tasks/abc432_g"
+    }
+  ]
+}

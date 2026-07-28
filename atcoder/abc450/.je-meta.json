@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc450",
+  "contest_name": "AtCoder Beginner Contest 450",
+  "url": "https://atcoder.jp/contests/abc450",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "3,2,1,GO",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_a"
+    },
+    {
+      "id": "b",
+      "name": "Split Ticketing",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_b"
+    },
+    {
+      "id": "c",
+      "name": "Puddles",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_c"
+    },
+    {
+      "id": "d",
+      "name": "Minimize Range",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_d"
+    },
+    {
+      "id": "e",
+      "name": "Fibonacci String",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_e"
+    },
+    {
+      "id": "f",
+      "name": "Strongly Connected 2",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_f"
+    },
+    {
+      "id": "g",
+      "name": "Random Subtraction",
+      "url": "https://atcoder.jp/contests/abc450/tasks/abc450_g"
+    }
+  ]
+}

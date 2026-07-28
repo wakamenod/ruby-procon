@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc409",
+  "contest_name": "AtCoder Beginner Contest 409",
+  "url": "https://atcoder.jp/contests/abc409",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Conflict",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_a"
+    },
+    {
+      "id": "b",
+      "name": "Citation",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_b"
+    },
+    {
+      "id": "c",
+      "name": "Equilateral Triangle",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_c"
+    },
+    {
+      "id": "d",
+      "name": "String Rotation",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_d"
+    },
+    {
+      "id": "e",
+      "name": "Pair Annihilation",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_e"
+    },
+    {
+      "id": "f",
+      "name": "Connecting Points",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_f"
+    },
+    {
+      "id": "g",
+      "name": "Accumulation of Wealth",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_g"
+    }
+  ]
+}

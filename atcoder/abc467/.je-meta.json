@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc467",
+  "contest_name": "AtCoder Beginner Contest 467",
+  "url": "https://atcoder.jp/contests/abc467",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Obesity",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_a"
+    },
+    {
+      "id": "b",
+      "name": "Keep the Change",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_b"
+    },
+    {
+      "id": "c",
+      "name": "Adjacent Sums (easy)",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_c"
+    },
+    {
+      "id": "d",
+      "name": "Concentric Circles",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_d"
+    },
+    {
+      "id": "e",
+      "name": "Adjacent Sums (hard)",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_e"
+    },
+    {
+      "id": "f",
+      "name": "Email Scheduling Optimization",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_f"
+    },
+    {
+      "id": "g",
+      "name": "Many Sweets Problem",
+      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_g"
+    }
+  ]
+}

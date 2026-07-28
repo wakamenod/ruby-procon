@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc400",
+  "contest_name": "AtCoder Beginner Contest 400",
+  "url": "https://atcoder.jp/contests/abc400",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "ABC400 Party",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_a"
+    },
+    {
+      "id": "b",
+      "name": "Sum of Geometric Series",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_b"
+    },
+    {
+      "id": "c",
+      "name": "2^a b^2",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_c"
+    },
+    {
+      "id": "d",
+      "name": "Takahashi the Wall Breaker",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_d"
+    },
+    {
+      "id": "e",
+      "name": "Ringo's Favorite Numbers 3",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_e"
+    },
+    {
+      "id": "f",
+      "name": "Happy Birthday! 3",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_f"
+    },
+    {
+      "id": "g",
+      "name": "Patisserie ABC 3",
+      "url": "https://atcoder.jp/contests/abc400/tasks/abc400_g"
+    }
+  ]
+}

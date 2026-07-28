@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc427",
+  "contest_name": "Panasonic Programming Contest 2025（AtCoder Beginner Contest 427）",
+  "url": "https://atcoder.jp/contests/abc427",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "ABC -> AC",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_a"
+    },
+    {
+      "id": "b",
+      "name": "Sum of Digits Sequence",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_b"
+    },
+    {
+      "id": "c",
+      "name": "Bipartize",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_c"
+    },
+    {
+      "id": "d",
+      "name": "The Simple Game",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_d"
+    },
+    {
+      "id": "e",
+      "name": "Wind Cleaning",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_e"
+    },
+    {
+      "id": "f",
+      "name": "Not Adjacent",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_f"
+    },
+    {
+      "id": "g",
+      "name": "Takahashi's Expectation 2",
+      "url": "https://atcoder.jp/contests/abc427/tasks/abc427_g"
+    }
+  ]
+}

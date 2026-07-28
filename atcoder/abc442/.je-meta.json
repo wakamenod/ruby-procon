@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc442",
+  "contest_name": "JPRS Programming Contest 2026#1 (AtCoder Beginner Contest 442)",
+  "url": "https://atcoder.jp/contests/abc442",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Count .",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_a"
+    },
+    {
+      "id": "b",
+      "name": "Music Player",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_b"
+    },
+    {
+      "id": "c",
+      "name": "Peer Review",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_c"
+    },
+    {
+      "id": "d",
+      "name": "Swap and Range Sum",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_d"
+    },
+    {
+      "id": "e",
+      "name": "Laser Takahashi",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_e"
+    },
+    {
+      "id": "f",
+      "name": "Diagonal Separation 2",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_f"
+    },
+    {
+      "id": "g",
+      "name": "Lightweight Knapsack",
+      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_g"
+    }
+  ]
+}

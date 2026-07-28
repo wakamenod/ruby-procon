@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc461",
+  "contest_name": "AtCoder Beginner Contest 461",
+  "url": "https://atcoder.jp/contests/abc461",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Armor",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_a"
+    },
+    {
+      "id": "b",
+      "name": "The Honest Woodcutters",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_b"
+    },
+    {
+      "id": "c",
+      "name": "Variety",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_c"
+    },
+    {
+      "id": "d",
+      "name": "Count Subgrid Sum = K",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_d"
+    },
+    {
+      "id": "e",
+      "name": "E-liter",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_e"
+    },
+    {
+      "id": "f",
+      "name": "Total Product is N",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_f"
+    },
+    {
+      "id": "g",
+      "name": "Graph Problem 2026",
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_g"
+    }
+  ]
+}

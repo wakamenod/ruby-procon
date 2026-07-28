@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc457",
+  "contest_name": "Polaris.AI Programming Contest 2026（AtCoder Beginner Contest 457）",
+  "url": "https://atcoder.jp/contests/abc457",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Array",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_a"
+    },
+    {
+      "id": "b",
+      "name": "Arrays",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_b"
+    },
+    {
+      "id": "c",
+      "name": "Long Sequence",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_c"
+    },
+    {
+      "id": "d",
+      "name": "Raise Minimum",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_d"
+    },
+    {
+      "id": "e",
+      "name": "Crossing Table Cloth",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_e"
+    },
+    {
+      "id": "f",
+      "name": "Second Gap",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_f"
+    },
+    {
+      "id": "g",
+      "name": "Catch All Apples",
+      "url": "https://atcoder.jp/contests/abc457/tasks/abc457_g"
+    }
+  ]
+}

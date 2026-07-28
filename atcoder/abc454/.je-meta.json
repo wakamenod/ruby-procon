@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc454",
+  "contest_name": "Keysight Technologies Programming Contest（AtCoder Beginner Contest 454）",
+  "url": "https://atcoder.jp/contests/abc454",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Closed interval",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_a"
+    },
+    {
+      "id": "b",
+      "name": "Mapping",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_b"
+    },
+    {
+      "id": "c",
+      "name": "Straw Millionaire",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_c"
+    },
+    {
+      "id": "d",
+      "name": "(xx)",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_d"
+    },
+    {
+      "id": "e",
+      "name": "LRUD Moving",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_e"
+    },
+    {
+      "id": "f",
+      "name": "Make it Palindrome 2",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_f"
+    },
+    {
+      "id": "g",
+      "name": "Mode in the Subtree",
+      "url": "https://atcoder.jp/contests/abc454/tasks/abc454_g"
+    }
+  ]
+}

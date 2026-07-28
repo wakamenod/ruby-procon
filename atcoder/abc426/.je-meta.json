@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc426",
+  "contest_name": "AtCoder Beginner Contest 426",
+  "url": "https://atcoder.jp/contests/abc426",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "OS Versions",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_a"
+    },
+    {
+      "id": "b",
+      "name": "The Odd One Out",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_b"
+    },
+    {
+      "id": "c",
+      "name": "Upgrade Required",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_c"
+    },
+    {
+      "id": "d",
+      "name": "Pop and Insert",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_d"
+    },
+    {
+      "id": "e",
+      "name": "Closest Moment",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_e"
+    },
+    {
+      "id": "f",
+      "name": "Clearance",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_f"
+    },
+    {
+      "id": "g",
+      "name": "Range Knapsack Query",
+      "url": "https://atcoder.jp/contests/abc426/tasks/abc426_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc411",
+  "contest_name": "UNIQUE VISION Programming Contest 2025 Summer (AtCoder Beginner Contest 411)",
+  "url": "https://atcoder.jp/contests/abc411",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Required Length",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_a"
+    },
+    {
+      "id": "b",
+      "name": "Distance Table",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_b"
+    },
+    {
+      "id": "c",
+      "name": "Black Intervals",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_c"
+    },
+    {
+      "id": "d",
+      "name": "Conflict 2",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_d"
+    },
+    {
+      "id": "e",
+      "name": "E [max]",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_e"
+    },
+    {
+      "id": "f",
+      "name": "Contraction",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_f"
+    },
+    {
+      "id": "g",
+      "name": "Count Cycles",
+      "url": "https://atcoder.jp/contests/abc411/tasks/abc411_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc416",
+  "contest_name": "AtCoder Beginner Contest 416",
+  "url": "https://atcoder.jp/contests/abc416",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Vacation Validation",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_a"
+    },
+    {
+      "id": "b",
+      "name": "1D Akari",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_b"
+    },
+    {
+      "id": "c",
+      "name": "Concat (X-th)",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_c"
+    },
+    {
+      "id": "d",
+      "name": "Match, Mod, Minimize 2",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_d"
+    },
+    {
+      "id": "e",
+      "name": "Development",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_e"
+    },
+    {
+      "id": "f",
+      "name": "Paint Tree 2",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_f"
+    },
+    {
+      "id": "g",
+      "name": "Concat (1st)",
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc439",
+  "contest_name": "AtCoder Beginner Contest 439",
+  "url": "https://atcoder.jp/contests/abc439",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "2^n - 2*n",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_a"
+    },
+    {
+      "id": "b",
+      "name": "Happy Number",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_b"
+    },
+    {
+      "id": "c",
+      "name": "2026",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_c"
+    },
+    {
+      "id": "d",
+      "name": "Kadomatsu Subsequence",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_d"
+    },
+    {
+      "id": "e",
+      "name": "Kite",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_e"
+    },
+    {
+      "id": "f",
+      "name": "Beautiful Kadomatsu",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_f"
+    },
+    {
+      "id": "g",
+      "name": "Sugoroku 6",
+      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_g"
+    }
+  ]
+}

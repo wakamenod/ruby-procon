@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc419",
+  "contest_name": "AtCoder Beginner Contest 419",
+  "url": "https://atcoder.jp/contests/abc419",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "AtCoder Language",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_a"
+    },
+    {
+      "id": "b",
+      "name": "Get Min",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_b"
+    },
+    {
+      "id": "c",
+      "name": "King's Summit",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_c"
+    },
+    {
+      "id": "d",
+      "name": "Substr Swap",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_d"
+    },
+    {
+      "id": "e",
+      "name": "Subarray Sum Divisibility",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_e"
+    },
+    {
+      "id": "f",
+      "name": "All Included",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_f"
+    },
+    {
+      "id": "g",
+      "name": "Count Simple Paths 2",
+      "url": "https://atcoder.jp/contests/abc419/tasks/abc419_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc422",
+  "contest_name": "AtCoder Beginner Contest 422",
+  "url": "https://atcoder.jp/contests/abc422",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Stage Clear",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_a"
+    },
+    {
+      "id": "b",
+      "name": "Looped Rope",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_b"
+    },
+    {
+      "id": "c",
+      "name": "AtCoder AAC Contest",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_c"
+    },
+    {
+      "id": "d",
+      "name": "Least Unbalanced",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_d"
+    },
+    {
+      "id": "e",
+      "name": "Colinear",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_e"
+    },
+    {
+      "id": "f",
+      "name": "Eat and Ride",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_f"
+    },
+    {
+      "id": "g",
+      "name": "Balls and Boxes",
+      "url": "https://atcoder.jp/contests/abc422/tasks/abc422_g"
+    }
+  ]
+}

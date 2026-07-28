@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc437",
+  "contest_name": "UNIQUE VISION Programming Contest 2025 Christmas (AtCoder Beginner Contest 437)",
+  "url": "https://atcoder.jp/contests/abc437",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Feet",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_a"
+    },
+    {
+      "id": "b",
+      "name": "Tombola",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_b"
+    },
+    {
+      "id": "c",
+      "name": "Reindeer and Sleigh 2",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_c"
+    },
+    {
+      "id": "d",
+      "name": "Sum of Differences",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_d"
+    },
+    {
+      "id": "e",
+      "name": "Sort Arrays",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_e"
+    },
+    {
+      "id": "f",
+      "name": "Manhattan Christmas Tree 2",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_f"
+    },
+    {
+      "id": "g",
+      "name": "Colorful Christmas Tree",
+      "url": "https://atcoder.jp/contests/abc437/tasks/abc437_g"
+    }
+  ]
+}

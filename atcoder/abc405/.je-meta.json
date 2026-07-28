@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc405",
+  "contest_name": "AtCoder Beginner Contest 405",
+  "url": "https://atcoder.jp/contests/abc405",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Is it rated?",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_a"
+    },
+    {
+      "id": "b",
+      "name": "Not All",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_b"
+    },
+    {
+      "id": "c",
+      "name": "Sum of Product",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_c"
+    },
+    {
+      "id": "d",
+      "name": "Escape Route",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_d"
+    },
+    {
+      "id": "e",
+      "name": "Fruit Lineup",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_e"
+    },
+    {
+      "id": "f",
+      "name": "Chord Crossing",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_f"
+    },
+    {
+      "id": "g",
+      "name": "Range Shuffle Query",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_g"
+    }
+  ]
+}

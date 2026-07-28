@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc431",
+  "contest_name": "TOYOTA SYSTEMS Programming Contest 2025（AtCoder Beginner Contest 431)",
+  "url": "https://atcoder.jp/contests/abc431",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Robot Balance",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_a"
+    },
+    {
+      "id": "b",
+      "name": "Robot Weight",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_b"
+    },
+    {
+      "id": "c",
+      "name": "Robot Factory",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_c"
+    },
+    {
+      "id": "d",
+      "name": "Robot Customize",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_d"
+    },
+    {
+      "id": "e",
+      "name": "Reflection on Grid",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_e"
+    },
+    {
+      "id": "f",
+      "name": "Almost Sorted 2",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_f"
+    },
+    {
+      "id": "g",
+      "name": "One Time Swap 2",
+      "url": "https://atcoder.jp/contests/abc431/tasks/abc431_g"
+    }
+  ]
+}

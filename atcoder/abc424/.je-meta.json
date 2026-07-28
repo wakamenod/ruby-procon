@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc424",
+  "contest_name": "AtCoder Beginner Contest 424",
+  "url": "https://atcoder.jp/contests/abc424",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Isosceles",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_a"
+    },
+    {
+      "id": "b",
+      "name": "Perfect",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_b"
+    },
+    {
+      "id": "c",
+      "name": "New Skill Acquired",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_c"
+    },
+    {
+      "id": "d",
+      "name": "2x2 Erasing 2",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_d"
+    },
+    {
+      "id": "e",
+      "name": "Cut in Half",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_e"
+    },
+    {
+      "id": "f",
+      "name": "Adding Chords",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_f"
+    },
+    {
+      "id": "g",
+      "name": "Set list",
+      "url": "https://atcoder.jp/contests/abc424/tasks/abc424_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc425",
+  "contest_name": "UNIQUE VISION Programming Contest 2025 Autumn (AtCoder Beginner Contest 425)",
+  "url": "https://atcoder.jp/contests/abc425",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Sigma Cubes",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_a"
+    },
+    {
+      "id": "b",
+      "name": "Find Permutation 2",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_b"
+    },
+    {
+      "id": "c",
+      "name": "Rotate and Sum Query",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_c"
+    },
+    {
+      "id": "d",
+      "name": "Ulam-Warburton Automaton",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_d"
+    },
+    {
+      "id": "e",
+      "name": "Count Sequences 2",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_e"
+    },
+    {
+      "id": "f",
+      "name": "Inserting Process",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_f"
+    },
+    {
+      "id": "g",
+      "name": "Sum of Min of XOR",
+      "url": "https://atcoder.jp/contests/abc425/tasks/abc425_g"
+    }
+  ]
+}

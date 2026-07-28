@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc436",
+  "contest_name": "AtCoder Beginner Contest 436",
+  "url": "https://atcoder.jp/contests/abc436",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "o-padding",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_a"
+    },
+    {
+      "id": "b",
+      "name": "Magic Square",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_b"
+    },
+    {
+      "id": "c",
+      "name": "2x2 Placing",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_c"
+    },
+    {
+      "id": "d",
+      "name": "Teleport Maze",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_d"
+    },
+    {
+      "id": "e",
+      "name": "Minimum Swap",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_e"
+    },
+    {
+      "id": "f",
+      "name": "Starry Landscape Photo",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_f"
+    },
+    {
+      "id": "g",
+      "name": "Linear Inequation",
+      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc410",
+  "contest_name": "AtCoder Beginner Contest 410",
+  "url": "https://atcoder.jp/contests/abc410",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "G1",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_a"
+    },
+    {
+      "id": "b",
+      "name": "Reverse Proxy",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_b"
+    },
+    {
+      "id": "c",
+      "name": "Rotatable Array",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_c"
+    },
+    {
+      "id": "d",
+      "name": "XOR Shortest Walk",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_d"
+    },
+    {
+      "id": "e",
+      "name": "Battles in a Row",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_e"
+    },
+    {
+      "id": "f",
+      "name": "Balanced Rectangles",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_f"
+    },
+    {
+      "id": "g",
+      "name": "Longest Chord Chain",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_g"
+    }
+  ]
+}

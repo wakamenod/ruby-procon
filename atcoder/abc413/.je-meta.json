@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc413",
+  "contest_name": "Denso Create Programming Contest 2025（AtCoder Beginner Contest 413）",
+  "url": "https://atcoder.jp/contests/abc413",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Content Too Large",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_a"
+    },
+    {
+      "id": "b",
+      "name": "cat 2",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_b"
+    },
+    {
+      "id": "c",
+      "name": "Large Queue",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_c"
+    },
+    {
+      "id": "d",
+      "name": "Make Geometric Sequence",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_d"
+    },
+    {
+      "id": "e",
+      "name": "Reverse 2^i",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_e"
+    },
+    {
+      "id": "f",
+      "name": "No Passage",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_f"
+    },
+    {
+      "id": "g",
+      "name": "Big Banned Grid",
+      "url": "https://atcoder.jp/contests/abc413/tasks/abc413_g"
+    }
+  ]
+}

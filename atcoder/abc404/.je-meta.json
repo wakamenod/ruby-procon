@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc404",
+  "contest_name": "AtCoder Beginner Contest 404",
+  "url": "https://atcoder.jp/contests/abc404",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Not Found",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_a"
+    },
+    {
+      "id": "b",
+      "name": "Grid Rotation",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_b"
+    },
+    {
+      "id": "c",
+      "name": "Cycle Graph?",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_c"
+    },
+    {
+      "id": "d",
+      "name": "Goin' to the Zoo",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_d"
+    },
+    {
+      "id": "e",
+      "name": "Bowls and Beans",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_e"
+    },
+    {
+      "id": "f",
+      "name": "Lost and Pound",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_f"
+    },
+    {
+      "id": "g",
+      "name": "Specified Range Sums",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_g"
+    }
+  ]
+}

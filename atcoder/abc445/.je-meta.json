@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc445",
+  "contest_name": "AtCoder Beginner Contest 445",
+  "url": "https://atcoder.jp/contests/abc445",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Strong Word",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_a"
+    },
+    {
+      "id": "b",
+      "name": "Center Alignment",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_b"
+    },
+    {
+      "id": "c",
+      "name": "Sugoroku Destination",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_c"
+    },
+    {
+      "id": "d",
+      "name": "Reconstruct Chocolate",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_d"
+    },
+    {
+      "id": "e",
+      "name": "Many LCMs",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_e"
+    },
+    {
+      "id": "f",
+      "name": "Exactly K Steps 2",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_f"
+    },
+    {
+      "id": "g",
+      "name": "Knight Placement",
+      "url": "https://atcoder.jp/contests/abc445/tasks/abc445_g"
+    }
+  ]
+}

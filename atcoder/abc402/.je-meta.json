@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc402",
+  "contest_name": "Tokio Marine & Nichido Fire Insurance Programming Contest 2025  (AtCoder Beginner Contest 402)",
+  "url": "https://atcoder.jp/contests/abc402",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "CBC",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_a"
+    },
+    {
+      "id": "b",
+      "name": "Restaurant Queue",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_b"
+    },
+    {
+      "id": "c",
+      "name": "Dislike Foods",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_c"
+    },
+    {
+      "id": "d",
+      "name": "Line Crossing",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_d"
+    },
+    {
+      "id": "e",
+      "name": "Payment Required",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_e"
+    },
+    {
+      "id": "f",
+      "name": "Path to Integer",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_f"
+    },
+    {
+      "id": "g",
+      "name": "Sum of Prod of Mod of Linear",
+      "url": "https://atcoder.jp/contests/abc402/tasks/abc402_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc423",
+  "contest_name": "AtCoder Beginner Contest 423",
+  "url": "https://atcoder.jp/contests/abc423",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Scary Fee",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_a"
+    },
+    {
+      "id": "b",
+      "name": "Locked Rooms",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_b"
+    },
+    {
+      "id": "c",
+      "name": "Lock All Doors",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_c"
+    },
+    {
+      "id": "d",
+      "name": "Long Waiting",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_d"
+    },
+    {
+      "id": "e",
+      "name": "Sum of Subarrays",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_e"
+    },
+    {
+      "id": "f",
+      "name": "Loud Cicada",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_f"
+    },
+    {
+      "id": "g",
+      "name": "Small Multiple 2",
+      "url": "https://atcoder.jp/contests/abc423/tasks/abc423_g"
+    }
+  ]
+}

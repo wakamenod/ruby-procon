@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc407",
+  "contest_name": "AtCoder Beginner Contest 407",
+  "url": "https://atcoder.jp/contests/abc407",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Approximation",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_a"
+    },
+    {
+      "id": "b",
+      "name": "P(X or Y)",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_b"
+    },
+    {
+      "id": "c",
+      "name": "Security 2",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_c"
+    },
+    {
+      "id": "d",
+      "name": "Domino Covering XOR",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_d"
+    },
+    {
+      "id": "e",
+      "name": "Most Valuable Parentheses",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_e"
+    },
+    {
+      "id": "f",
+      "name": "Sums of Sliding Window Maximum",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_f"
+    },
+    {
+      "id": "g",
+      "name": "Domino Covering SUM",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_g"
+    }
+  ]
+}

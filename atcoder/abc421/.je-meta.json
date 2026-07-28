@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc421",
+  "contest_name": "AtCoder Beginner Contest 421",
+  "url": "https://atcoder.jp/contests/abc421",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Misdelivery",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_a"
+    },
+    {
+      "id": "b",
+      "name": "Fibonacci Reversed",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_b"
+    },
+    {
+      "id": "c",
+      "name": "Alternated",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_c"
+    },
+    {
+      "id": "d",
+      "name": "RLE Moving",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_d"
+    },
+    {
+      "id": "e",
+      "name": "Yacht",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_e"
+    },
+    {
+      "id": "f",
+      "name": "Erase between X and Y",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_f"
+    },
+    {
+      "id": "g",
+      "name": "Increase to make it Increasing",
+      "url": "https://atcoder.jp/contests/abc421/tasks/abc421_g"
+    }
+  ]
+}

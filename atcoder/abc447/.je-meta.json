@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc447",
+  "contest_name": "AtCoder Beginner Contest 447",
+  "url": "https://atcoder.jp/contests/abc447",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Seats 2",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_a"
+    },
+    {
+      "id": "b",
+      "name": "mpp",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_b"
+    },
+    {
+      "id": "c",
+      "name": "Insert and Erase A",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_c"
+    },
+    {
+      "id": "d",
+      "name": "Take ABC 2",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_d"
+    },
+    {
+      "id": "e",
+      "name": "Divide Graph",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_e"
+    },
+    {
+      "id": "f",
+      "name": "Centipede Graph",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_f"
+    },
+    {
+      "id": "g",
+      "name": "Div. 1 & Div. 2",
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_g"
+    }
+  ]
+}

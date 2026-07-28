@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc455",
+  "contest_name": "Ｓｋｙ Inc, Programming Contest 2026 (AtCoder Beginner Contest 455)",
+  "url": "https://atcoder.jp/contests/abc455",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "455",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_a"
+    },
+    {
+      "id": "b",
+      "name": "Spiral Galaxy",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_b"
+    },
+    {
+      "id": "c",
+      "name": "Vanish",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_c"
+    },
+    {
+      "id": "d",
+      "name": "Card Pile Query",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_d"
+    },
+    {
+      "id": "e",
+      "name": "Unbalanced ABC Substrings",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_e"
+    },
+    {
+      "id": "f",
+      "name": "Merge Slimes 2",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_f"
+    },
+    {
+      "id": "g",
+      "name": "Balanced Subarrays",
+      "url": "https://atcoder.jp/contests/abc455/tasks/abc455_g"
+    }
+  ]
+}

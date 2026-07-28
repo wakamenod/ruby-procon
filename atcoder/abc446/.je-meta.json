@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc446",
+  "contest_name": "AtCoder Beginner Contest 446",
+  "url": "https://atcoder.jp/contests/abc446",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Handmaid",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_a"
+    },
+    {
+      "id": "b",
+      "name": "Greedy Draft",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_b"
+    },
+    {
+      "id": "c",
+      "name": "Omelette Restaurant",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_c"
+    },
+    {
+      "id": "d",
+      "name": "Max Straight",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_d"
+    },
+    {
+      "id": "e",
+      "name": "Multiple-Free Sequences",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_e"
+    },
+    {
+      "id": "f",
+      "name": "Reachable Set 2",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_f"
+    },
+    {
+      "id": "g",
+      "name": "221 Subsequence",
+      "url": "https://atcoder.jp/contests/abc446/tasks/abc446_g"
+    }
+  ]
+}

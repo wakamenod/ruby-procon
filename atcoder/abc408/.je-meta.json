@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc408",
+  "contest_name": "AtCoder Beginner Contest 408",
+  "url": "https://atcoder.jp/contests/abc408",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Timeout",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_a"
+    },
+    {
+      "id": "b",
+      "name": "Compression",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_b"
+    },
+    {
+      "id": "c",
+      "name": "Not All Covered",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_c"
+    },
+    {
+      "id": "d",
+      "name": "Flip to Gather",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_d"
+    },
+    {
+      "id": "e",
+      "name": "Minimum OR Path",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_e"
+    },
+    {
+      "id": "f",
+      "name": "Athletic",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_f"
+    },
+    {
+      "id": "g",
+      "name": "A/B < p/q < C/D",
+      "url": "https://atcoder.jp/contests/abc408/tasks/abc408_g"
+    }
+  ]
+}

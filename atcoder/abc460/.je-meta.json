@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc460",
+  "contest_name": "AtCoder Beginner Contest 460",
+  "url": "https://atcoder.jp/contests/abc460",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Mod While Positive",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_a"
+    },
+    {
+      "id": "b",
+      "name": "Two Rings",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_b"
+    },
+    {
+      "id": "c",
+      "name": "Sushi",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_c"
+    },
+    {
+      "id": "d",
+      "name": "Repeatedly Repainting",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_d"
+    },
+    {
+      "id": "e",
+      "name": "x + y ≡ x + y",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_e"
+    },
+    {
+      "id": "f",
+      "name": "Farthest Pair Query",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_f"
+    },
+    {
+      "id": "g",
+      "name": "Vertex Flip Query",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_g"
+    }
+  ]
+}

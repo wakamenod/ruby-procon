@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc414",
+  "contest_name": "Mirrativ Programming Contest 2025 (AtCoder Beginner Contest 414)",
+  "url": "https://atcoder.jp/contests/abc414",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Streamer Takahashi",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_a"
+    },
+    {
+      "id": "b",
+      "name": "String Too Long",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_b"
+    },
+    {
+      "id": "c",
+      "name": "Palindromic in Both Bases",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_c"
+    },
+    {
+      "id": "d",
+      "name": "Transmission Mission",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_d"
+    },
+    {
+      "id": "e",
+      "name": "Count A%B=C",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_e"
+    },
+    {
+      "id": "f",
+      "name": "Jump Traveling",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_f"
+    },
+    {
+      "id": "g",
+      "name": "AtCoder Express 4",
+      "url": "https://atcoder.jp/contests/abc414/tasks/abc414_g"
+    }
+  ]
+}

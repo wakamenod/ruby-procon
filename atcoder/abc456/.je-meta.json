@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc456",
+  "contest_name": "AtCoder Beginner Contest 456",
+  "url": "https://atcoder.jp/contests/abc456",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Dice",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_a"
+    },
+    {
+      "id": "b",
+      "name": "456",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_b"
+    },
+    {
+      "id": "c",
+      "name": "Not Adjacent",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_c"
+    },
+    {
+      "id": "d",
+      "name": "Not Adjacent 2",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_d"
+    },
+    {
+      "id": "e",
+      "name": "Endless Holidays",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_e"
+    },
+    {
+      "id": "f",
+      "name": "Plan Holidays",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_f"
+    },
+    {
+      "id": "g",
+      "name": "Count Holidays",
+      "url": "https://atcoder.jp/contests/abc456/tasks/abc456_g"
+    }
+  ]
+}

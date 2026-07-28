@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc430",
+  "contest_name": "AtCoder Beginner Contest 430",
+  "url": "https://atcoder.jp/contests/abc430",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Candy Cookie Law",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_a"
+    },
+    {
+      "id": "b",
+      "name": "Count Subgrid",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_b"
+    },
+    {
+      "id": "c",
+      "name": "Truck Driver",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_c"
+    },
+    {
+      "id": "d",
+      "name": "Neighbor Distance",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_d"
+    },
+    {
+      "id": "e",
+      "name": "Shift String",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_e"
+    },
+    {
+      "id": "f",
+      "name": "Back and Forth Filling",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_f"
+    },
+    {
+      "id": "g",
+      "name": "Range Set Modifying Query",
+      "url": "https://atcoder.jp/contests/abc430/tasks/abc430_g"
+    }
+  ]
+}

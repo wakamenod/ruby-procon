@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc452",
+  "contest_name": "AtCoder Beginner Contest 452",
+  "url": "https://atcoder.jp/contests/abc452",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Gothec",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_a"
+    },
+    {
+      "id": "b",
+      "name": "Draw Frame",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_b"
+    },
+    {
+      "id": "c",
+      "name": "Fishbones",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_c"
+    },
+    {
+      "id": "d",
+      "name": "No-Subsequence Substring",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_d"
+    },
+    {
+      "id": "e",
+      "name": "You WILL Like Sigma Problem",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_e"
+    },
+    {
+      "id": "f",
+      "name": "Interval Inversion Count",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_f"
+    },
+    {
+      "id": "g",
+      "name": "221 Substring",
+      "url": "https://atcoder.jp/contests/abc452/tasks/abc452_g"
+    }
+  ]
+}

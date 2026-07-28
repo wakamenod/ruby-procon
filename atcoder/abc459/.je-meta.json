@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc459",
+  "contest_name": "Tokio Marine & Nichido Fire Insurance Programming Contest 2026  (AtCoder Beginner Contest 459)",
+  "url": "https://atcoder.jp/contests/abc459",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Hell, World!",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_a"
+    },
+    {
+      "id": "b",
+      "name": "459",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_b"
+    },
+    {
+      "id": "c",
+      "name": "Drop Blocks",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_c"
+    },
+    {
+      "id": "d",
+      "name": "Adjacent Distinct String",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_d"
+    },
+    {
+      "id": "e",
+      "name": "Select from Subtrees",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_e"
+    },
+    {
+      "id": "f",
+      "name": "-1, +1",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_f"
+    },
+    {
+      "id": "g",
+      "name": "Golf 2",
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_g"
+    }
+  ]
+}

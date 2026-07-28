@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc448",
+  "contest_name": "AtCoder Beginner Contest 448",
+  "url": "https://atcoder.jp/contests/abc448",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "chmin",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_a"
+    },
+    {
+      "id": "b",
+      "name": "Pepper Addiction",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_b"
+    },
+    {
+      "id": "c",
+      "name": "Except and Min",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_c"
+    },
+    {
+      "id": "d",
+      "name": "Integer-duplicated Path",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_d"
+    },
+    {
+      "id": "e",
+      "name": "Simple Division",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_e"
+    },
+    {
+      "id": "f",
+      "name": "Authentic Traveling Salesman Problem",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_f"
+    },
+    {
+      "id": "g",
+      "name": "Conquest",
+      "url": "https://atcoder.jp/contests/abc448/tasks/abc448_g"
+    }
+  ]
+}

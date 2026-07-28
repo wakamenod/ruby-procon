@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc464",
+  "contest_name": "Japanese Student Championship 2026",
+  "url": "https://atcoder.jp/contests/abc464",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Decisive Battle",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_a"
+    },
+    {
+      "id": "b",
+      "name": "Crop",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_b"
+    },
+    {
+      "id": "c",
+      "name": "Plumage Palette",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_c"
+    },
+    {
+      "id": "d",
+      "name": "Celester",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_d"
+    },
+    {
+      "id": "e",
+      "name": "Fill-Rect Query",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_e"
+    },
+    {
+      "id": "f",
+      "name": "Random Vault Heist",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_f"
+    },
+    {
+      "id": "g",
+      "name": "Celester 2",
+      "url": "https://atcoder.jp/contests/abc464/tasks/abc464_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc440",
+  "contest_name": "AtCoder Beginner Contest 440",
+  "url": "https://atcoder.jp/contests/abc440",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Octave",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_a"
+    },
+    {
+      "id": "b",
+      "name": "Trifecta",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_b"
+    },
+    {
+      "id": "c",
+      "name": "Striped Horse",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_c"
+    },
+    {
+      "id": "d",
+      "name": "Forbidden List 2",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_d"
+    },
+    {
+      "id": "e",
+      "name": "Cookies",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_e"
+    },
+    {
+      "id": "f",
+      "name": "Egoism",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_f"
+    },
+    {
+      "id": "g",
+      "name": "Haunted House",
+      "url": "https://atcoder.jp/contests/abc440/tasks/abc440_g"
+    }
+  ]
+}

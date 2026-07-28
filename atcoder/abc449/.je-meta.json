@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc449",
+  "contest_name": "AtCoder Beginner Contest 449",
+  "url": "https://atcoder.jp/contests/abc449",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "π",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_a"
+    },
+    {
+      "id": "b",
+      "name": "Deconstruct Chocolate",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_b"
+    },
+    {
+      "id": "c",
+      "name": "Comfortable Distance",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_c"
+    },
+    {
+      "id": "d",
+      "name": "Make Target 2",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_d"
+    },
+    {
+      "id": "e",
+      "name": "A += v",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_e"
+    },
+    {
+      "id": "f",
+      "name": "Grid Clipping",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_f"
+    },
+    {
+      "id": "g",
+      "name": "Many Repunit Sum 2",
+      "url": "https://atcoder.jp/contests/abc449/tasks/abc449_g"
+    }
+  ]
+}

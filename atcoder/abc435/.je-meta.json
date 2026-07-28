@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc435",
+  "contest_name": "AtCoder Beginner Contest 435",
+  "url": "https://atcoder.jp/contests/abc435",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Triangular Number",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_a"
+    },
+    {
+      "id": "b",
+      "name": "No-Divisible Range",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_b"
+    },
+    {
+      "id": "c",
+      "name": "Domino",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_c"
+    },
+    {
+      "id": "d",
+      "name": "Reachability Query 2",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_d"
+    },
+    {
+      "id": "e",
+      "name": "Cover query",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_e"
+    },
+    {
+      "id": "f",
+      "name": "Cat exercise",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_f"
+    },
+    {
+      "id": "g",
+      "name": "Domino Arrangement",
+      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_g"
+    }
+  ]
+}

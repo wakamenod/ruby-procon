@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <set>
+using namespace std;
+
+int main() {
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+  int H, W; cin>>H>>W;
+  for (int i=0; i<H; i++) {
+    for (int j=0; j<W; j++) {
+      if (i==0||i==H-1) {
+        cout << "#";
+      } else {
+        cout << ((j==0||j==W-1)?"#":".");
+      }
+    }
+    cout << "\n";
+  }
+
+
+  return 0;
+}

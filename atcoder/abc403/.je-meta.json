@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc403",
+  "contest_name": "AtCoder Beginner Contest 403",
+  "url": "https://atcoder.jp/contests/abc403",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Odd Position Sum",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_a"
+    },
+    {
+      "id": "b",
+      "name": "Four Hidden",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_b"
+    },
+    {
+      "id": "c",
+      "name": "403 Forbidden",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_c"
+    },
+    {
+      "id": "d",
+      "name": "Forbidden Difference",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_d"
+    },
+    {
+      "id": "e",
+      "name": "Forbidden Prefix",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_e"
+    },
+    {
+      "id": "f",
+      "name": "Shortest One Formula",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_f"
+    },
+    {
+      "id": "g",
+      "name": "Odd Position Sum Query",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_g"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc443",
+  "contest_name": "Denso Create Programming Contest 2026（AtCoder Beginner Contest 443）",
+  "url": "https://atcoder.jp/contests/abc443",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Append s",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_a"
+    },
+    {
+      "id": "b",
+      "name": "Setsubun",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_b"
+    },
+    {
+      "id": "c",
+      "name": "Chokutter Addiction",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_c"
+    },
+    {
+      "id": "d",
+      "name": "Pawn Line",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_d"
+    },
+    {
+      "id": "e",
+      "name": "Climbing Silver",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_e"
+    },
+    {
+      "id": "f",
+      "name": "Non-Increasing Number",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_f"
+    },
+    {
+      "id": "g",
+      "name": "Another Mod of Linear Problem",
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_g"
+    }
+  ]
+}

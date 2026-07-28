@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc417",
+  "contest_name": "AtCoder Beginner Contest 417",
+  "url": "https://atcoder.jp/contests/abc417",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "A Substring",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_a"
+    },
+    {
+      "id": "b",
+      "name": "Search and Delete",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_b"
+    },
+    {
+      "id": "c",
+      "name": "Distance Indicators",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_c"
+    },
+    {
+      "id": "d",
+      "name": "Takahashi's Expectation",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_d"
+    },
+    {
+      "id": "e",
+      "name": "A Path in A Dictionary",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_e"
+    },
+    {
+      "id": "f",
+      "name": "Random Gathering",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_f"
+    },
+    {
+      "id": "g",
+      "name": "Binary Cat",
+      "url": "https://atcoder.jp/contests/abc417/tasks/abc417_g"
+    }
+  ]
+}
