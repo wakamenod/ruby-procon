@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc469",
+  "contest_name": "AtCoder Beginner Contest 469",
+  "url": "https://atcoder.jp/contests/abc469",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Train Car",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_a"
+    },
+    {
+      "id": "b",
+      "name": "Isolated Seats",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_b"
+    },
+    {
+      "id": "c",
+      "name": "Cantrip",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_c"
+    },
+    {
+      "id": "d",
+      "name": "The Big Two",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_d"
+    },
+    {
+      "id": "e",
+      "name": "Pro Exam Eligibility",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_e"
+    },
+    {
+      "id": "f",
+      "name": "GCD Maximum Spanning Tree",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_f"
+    },
+    {
+      "id": "g",
+      "name": "K-nacci Operations",
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_g"
+    }
+  ]
+}

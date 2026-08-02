@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 #include <algorithm>
+#include <set>
 using namespace std;
 
 int main() {
@@ -13,7 +14,7 @@ int main() {
 
   int ch=X-1;
   int cw=Y-1;
-  int cnt=0;
+  set<string> cnt;
   for (int i=0; i<T.length(); i++) {
     if (T[i]=='U') {
       if (ch-1 >=0 && S[ch-1][cw] != '#') {
@@ -35,10 +36,10 @@ int main() {
         cw++;
       }
     }
-    if (S[ch][cw]=='@')cnt++;
+    if (S[ch][cw]=='@')cnt.insert(format("{:0<5}", ch) + format("{:0<5}", cw));
   }
 
-  cout << ch+1 << " " << cw+1 << " " << cnt;
+  cout << ch+1 << " " << cw+1 << " " << cnt.size();
 
   return 0;
 }

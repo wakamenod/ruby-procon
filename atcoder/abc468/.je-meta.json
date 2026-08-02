@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc468",
+  "contest_name": "AtCoder Beginner Contest 468",
+  "url": "https://atcoder.jp/contests/abc468",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Maximal Value",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
+    },
+    {
+      "id": "b",
+      "name": "Corridor Watch",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_b"
+    },
+    {
+      "id": "c",
+      "name": "Between P and Q",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_c"
+    },
+    {
+      "id": "d",
+      "name": "Pre-Palindrome",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_d"
+    },
+    {
+      "id": "e",
+      "name": "Sum of Average",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_e"
+    },
+    {
+      "id": "f",
+      "name": "Chmax",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_f"
+    },
+    {
+      "id": "g",
+      "name": "Restricted Permutation",
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_g"
+    }
+  ]
+}
