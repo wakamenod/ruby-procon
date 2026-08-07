@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc355",
+  "contest_name": "Tokio Marine & Nichido Fire Insurance Programming Contest 2024 (AtCoder Beginner Contest 355)",
+  "url": "https://atcoder.jp/contests/abc355",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Who Ate the Cake?",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_a"
+    },
+    {
+      "id": "b",
+      "name": "Piano 2",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_b"
+    },
+    {
+      "id": "c",
+      "name": "Bingo 2",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_c"
+    },
+    {
+      "id": "d",
+      "name": "Intersecting Intervals",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_d"
+    },
+    {
+      "id": "e",
+      "name": "Guess the Sum",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_e"
+    },
+    {
+      "id": "f",
+      "name": "MST Query",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_f"
+    },
+    {
+      "id": "g",
+      "name": "Baseball",
+      "url": "https://atcoder.jp/contests/abc355/tasks/abc355_g"
+    }
+  ]
+}

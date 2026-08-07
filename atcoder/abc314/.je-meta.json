@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc314",
+  "contest_name": "AtCoder Beginner Contest 314",
+  "url": "https://atcoder.jp/contests/abc314",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "3.14",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_a"
+    },
+    {
+      "id": "b",
+      "name": "Roulette",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_b"
+    },
+    {
+      "id": "c",
+      "name": "Rotate Colored Subsequence",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_c"
+    },
+    {
+      "id": "d",
+      "name": "LOWER",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_d"
+    },
+    {
+      "id": "e",
+      "name": "Roulettes",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_e"
+    },
+    {
+      "id": "f",
+      "name": "A Certain Game",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_f"
+    },
+    {
+      "id": "g",
+      "name": "Amulets",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_g"
+    },
+    {
+      "id": "ex",
+      "name": "Disk and Segments",
+      "url": "https://atcoder.jp/contests/abc314/tasks/abc314_h"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc353",
+  "contest_name": "AtCoder Beginner Contest 353",
+  "url": "https://atcoder.jp/contests/abc353",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Buildings",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_a"
+    },
+    {
+      "id": "b",
+      "name": "AtCoder Amusement Park",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_b"
+    },
+    {
+      "id": "c",
+      "name": "Sigma Problem",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_c"
+    },
+    {
+      "id": "d",
+      "name": "Another Sigma Problem",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_d"
+    },
+    {
+      "id": "e",
+      "name": "Yet Another Sigma Problem",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_e"
+    },
+    {
+      "id": "f",
+      "name": "Tile Distance",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_f"
+    },
+    {
+      "id": "g",
+      "name": "Merchant Takahashi",
+      "url": "https://atcoder.jp/contests/abc353/tasks/abc353_g"
+    }
+  ]
+}

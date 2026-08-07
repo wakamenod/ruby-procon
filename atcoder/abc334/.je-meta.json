@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc334",
+  "contest_name": "UNIQUE VISION Programming Contest 2023 Christmas (AtCoder Beginner Contest 334)",
+  "url": "https://atcoder.jp/contests/abc334",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Christmas Present",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_a"
+    },
+    {
+      "id": "b",
+      "name": "Christmas Trees",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_b"
+    },
+    {
+      "id": "c",
+      "name": "Socks 2",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_c"
+    },
+    {
+      "id": "d",
+      "name": "Reindeer and Sleigh",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_d"
+    },
+    {
+      "id": "e",
+      "name": "Christmas Color Grid 1",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_e"
+    },
+    {
+      "id": "f",
+      "name": "Christmas Present 2",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_f"
+    },
+    {
+      "id": "g",
+      "name": "Christmas Color Grid 2",
+      "url": "https://atcoder.jp/contests/abc334/tasks/abc334_g"
+    }
+  ]
+}

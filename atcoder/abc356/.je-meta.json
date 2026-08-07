@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc356",
+  "contest_name": "AtCoder Beginner Contest 356",
+  "url": "https://atcoder.jp/contests/abc356",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Subsegment Reverse",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_a"
+    },
+    {
+      "id": "b",
+      "name": "Nutrients",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_b"
+    },
+    {
+      "id": "c",
+      "name": "Keys",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_c"
+    },
+    {
+      "id": "d",
+      "name": "Masked Popcount",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_d"
+    },
+    {
+      "id": "e",
+      "name": "Max/Min",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_e"
+    },
+    {
+      "id": "f",
+      "name": "Distance Component Size Query",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_f"
+    },
+    {
+      "id": "g",
+      "name": "Freestyle",
+      "url": "https://atcoder.jp/contests/abc356/tasks/abc356_g"
+    }
+  ]
+}

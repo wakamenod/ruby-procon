@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc330",
+  "contest_name": "TOYOTA SYSTEMS Programming Contest 2023(AtCoder Beginner Contest 330)",
+  "url": "https://atcoder.jp/contests/abc330",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Counting Passes",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_a"
+    },
+    {
+      "id": "b",
+      "name": "Minimize Abs 1",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_b"
+    },
+    {
+      "id": "c",
+      "name": "Minimize Abs 2",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_c"
+    },
+    {
+      "id": "d",
+      "name": "Counting Ls",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_d"
+    },
+    {
+      "id": "e",
+      "name": "Mex and Update",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_e"
+    },
+    {
+      "id": "f",
+      "name": "Minimize Bounding  Square",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_f"
+    },
+    {
+      "id": "g",
+      "name": "Inversion Squared",
+      "url": "https://atcoder.jp/contests/abc330/tasks/abc330_g"
+    }
+  ]
+}

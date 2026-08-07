@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc331",
+  "contest_name": "Daiwa Securities Co. Ltd. Programming Contest 2023（AtCoder Beginner Contest 331）",
+  "url": "https://atcoder.jp/contests/abc331",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Tomorrow",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_a"
+    },
+    {
+      "id": "b",
+      "name": "Buy One Carton of Milk",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_b"
+    },
+    {
+      "id": "c",
+      "name": "Sum of Numbers Greater Than Me",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_c"
+    },
+    {
+      "id": "d",
+      "name": "Tile Pattern",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_d"
+    },
+    {
+      "id": "e",
+      "name": "Set Meal",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_e"
+    },
+    {
+      "id": "f",
+      "name": "Palindrome Query",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_f"
+    },
+    {
+      "id": "g",
+      "name": "Collect Them All",
+      "url": "https://atcoder.jp/contests/abc331/tasks/abc331_g"
+    }
+  ]
+}

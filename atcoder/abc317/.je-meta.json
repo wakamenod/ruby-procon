@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc317",
+  "contest_name": "GAMEFREAK Programming Contest 2023 (AtCoder Beginner Contest 317)",
+  "url": "https://atcoder.jp/contests/abc317",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Potions",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_a"
+    },
+    {
+      "id": "b",
+      "name": "MissingNo.",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_b"
+    },
+    {
+      "id": "c",
+      "name": "Remembering the Days",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_c"
+    },
+    {
+      "id": "d",
+      "name": "President",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_d"
+    },
+    {
+      "id": "e",
+      "name": "Avoid Eye Contact",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_e"
+    },
+    {
+      "id": "f",
+      "name": "Nim",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_f"
+    },
+    {
+      "id": "g",
+      "name": "Rearranging",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_g"
+    },
+    {
+      "id": "ex",
+      "name": "Walk",
+      "url": "https://atcoder.jp/contests/abc317/tasks/abc317_h"
+    }
+  ]
+}

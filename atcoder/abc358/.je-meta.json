@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc358",
+  "contest_name": "AtCoder Beginner Contest 358",
+  "url": "https://atcoder.jp/contests/abc358",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Welcome to AtCoder Land",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_a"
+    },
+    {
+      "id": "b",
+      "name": "Ticket Counter",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_b"
+    },
+    {
+      "id": "c",
+      "name": "Popcorn",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_c"
+    },
+    {
+      "id": "d",
+      "name": "Souvenirs",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_d"
+    },
+    {
+      "id": "e",
+      "name": "Alphabet Tiles",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_e"
+    },
+    {
+      "id": "f",
+      "name": "Easiest Maze",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_f"
+    },
+    {
+      "id": "g",
+      "name": "AtCoder Tour",
+      "url": "https://atcoder.jp/contests/abc358/tasks/abc358_g"
+    }
+  ]
+}

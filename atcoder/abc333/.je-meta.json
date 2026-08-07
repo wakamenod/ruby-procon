@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc333",
+  "contest_name": "Toyota Programming Contest 2023#8（AtCoder Beginner Contest 333）",
+  "url": "https://atcoder.jp/contests/abc333",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Three Threes",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_a"
+    },
+    {
+      "id": "b",
+      "name": "Pentagon",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_b"
+    },
+    {
+      "id": "c",
+      "name": "Repunit Trio",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_c"
+    },
+    {
+      "id": "d",
+      "name": "Erase Leaves",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_d"
+    },
+    {
+      "id": "e",
+      "name": "Takahashi Quest",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_e"
+    },
+    {
+      "id": "f",
+      "name": "Bomb Game 2",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_f"
+    },
+    {
+      "id": "g",
+      "name": "Nearest Fraction",
+      "url": "https://atcoder.jp/contests/abc333/tasks/abc333_g"
+    }
+  ]
+}

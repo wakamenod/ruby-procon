@@ -1,6 +1,8 @@
-$stdin = DATA
-n = gets.to_i
-p gets.split.take(n).collect(&:to_i)
-__END__
-3
-10 20 30
+S=[]
+cs=0
+gets.to_i.times {
+  s, c = gets.split
+  S << s
+  cs += c.to_i
+}
+puts S.sort[cs%S.length]

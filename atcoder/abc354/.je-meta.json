@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc354",
+  "contest_name": "Panasonic Programming Contest 2024（AtCoder Beginner Contest 354）",
+  "url": "https://atcoder.jp/contests/abc354",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Exponential Plant",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_a"
+    },
+    {
+      "id": "b",
+      "name": "AtCoder Janken 2",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_b"
+    },
+    {
+      "id": "c",
+      "name": "AtCoder Magics",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_c"
+    },
+    {
+      "id": "d",
+      "name": "AtCoder Wallpaper",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_d"
+    },
+    {
+      "id": "e",
+      "name": "Remove Pairs",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_e"
+    },
+    {
+      "id": "f",
+      "name": "Useless for LIS",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_f"
+    },
+    {
+      "id": "g",
+      "name": "Select Strings",
+      "url": "https://atcoder.jp/contests/abc354/tasks/abc354_g"
+    }
+  ]
+}

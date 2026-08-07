@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc336",
+  "contest_name": "AtCoder Beginner Contest 336",
+  "url": "https://atcoder.jp/contests/abc336",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Long Loong",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_a"
+    },
+    {
+      "id": "b",
+      "name": "CTZ",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_b"
+    },
+    {
+      "id": "c",
+      "name": "Even Digits",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_c"
+    },
+    {
+      "id": "d",
+      "name": "Pyramid",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_d"
+    },
+    {
+      "id": "e",
+      "name": "Digit Sum Divisible",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_e"
+    },
+    {
+      "id": "f",
+      "name": "Rotation Puzzle",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_f"
+    },
+    {
+      "id": "g",
+      "name": "16 Integers",
+      "url": "https://atcoder.jp/contests/abc336/tasks/abc336_g"
+    }
+  ]
+}
