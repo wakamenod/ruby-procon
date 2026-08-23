@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc472",
+  "contest_name": "AtCoder Beginner Contest 472",
+  "url": "https://atcoder.jp/contests/abc472",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "A",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_a"
+    },
+    {
+      "id": "b",
+      "name": "Break a Stick",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_b"
+    },
+    {
+      "id": "c",
+      "name": "On a Diet",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_c"
+    },
+    {
+      "id": "d",
+      "name": "Bomber Mad",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_d"
+    },
+    {
+      "id": "e",
+      "name": "Odd Cycle",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_e"
+    },
+    {
+      "id": "f",
+      "name": "Centroid of a Slice",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_f"
+    },
+    {
+      "id": "g",
+      "name": "Cascading Grid",
+      "url": "https://atcoder.jp/contests/abc472/tasks/abc472_g"
+    }
+  ]
+}

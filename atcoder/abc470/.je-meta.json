@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc470",
+  "contest_name": "JPRS Programming Contest 2026#2 (AtCoder Beginner Contest 470)",
+  "url": "https://atcoder.jp/contests/abc470",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Fizz",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_a"
+    },
+    {
+      "id": "b",
+      "name": "Monocolor",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_b"
+    },
+    {
+      "id": "c",
+      "name": "Inc, Dec, Xor",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_c"
+    },
+    {
+      "id": "d",
+      "name": "Inverse and Swap",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_d"
+    },
+    {
+      "id": "e",
+      "name": "Concentration",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_e"
+    },
+    {
+      "id": "f",
+      "name": "Googol Swaps",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_f"
+    },
+    {
+      "id": "g",
+      "name": "ΣШX",
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_g"
+    }
+  ]
+}

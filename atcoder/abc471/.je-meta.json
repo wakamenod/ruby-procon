@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc471",
+  "contest_name": "AtCoder Beginner Contest 471",
+  "url": "https://atcoder.jp/contests/abc471",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Nine or Nein",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_a"
+    },
+    {
+      "id": "b",
+      "name": "Survey Tabulation",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_b"
+    },
+    {
+      "id": "c",
+      "name": "Cookies and Greedy Takahashi",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_c"
+    },
+    {
+      "id": "d",
+      "name": "Chargers",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_d"
+    },
+    {
+      "id": "e",
+      "name": "Sum of Square of Sum",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_e"
+    },
+    {
+      "id": "f",
+      "name": "Concat (maximize)",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_f"
+    },
+    {
+      "id": "g",
+      "name": "Caeser Syllables",
+      "url": "https://atcoder.jp/contests/abc471/tasks/abc471_g"
+    }
+  ]
+}

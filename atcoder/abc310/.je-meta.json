@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc310",
+  "contest_name": "freee Programming Contest 2023（AtCoder Beginner Contest 310）",
+  "url": "https://atcoder.jp/contests/abc310",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Order Something Else",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_a"
+    },
+    {
+      "id": "b",
+      "name": "Strictly Superior",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_b"
+    },
+    {
+      "id": "c",
+      "name": "Reversible",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_c"
+    },
+    {
+      "id": "d",
+      "name": "Peaceful Teams",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_d"
+    },
+    {
+      "id": "e",
+      "name": "NAND repeatedly",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_e"
+    },
+    {
+      "id": "f",
+      "name": "Make 10 Again",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_f"
+    },
+    {
+      "id": "g",
+      "name": "Takahashi And Pass-The-Ball Game",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_g"
+    },
+    {
+      "id": "ex",
+      "name": "Negative Cost",
+      "url": "https://atcoder.jp/contests/abc310/tasks/abc310_h"
+    }
+  ]
+}

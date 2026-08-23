@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc312",
+  "contest_name": "UNIQUE VISION Programming Contest 2023 Summer(AtCoder Beginner Contest 312)",
+  "url": "https://atcoder.jp/contests/abc312",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Chord",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_a"
+    },
+    {
+      "id": "b",
+      "name": "TaK Code",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_b"
+    },
+    {
+      "id": "c",
+      "name": "Invisible Hand",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_c"
+    },
+    {
+      "id": "d",
+      "name": "Count Bracket Sequences",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_d"
+    },
+    {
+      "id": "e",
+      "name": "Tangency of Cuboids",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_e"
+    },
+    {
+      "id": "f",
+      "name": "Cans and Openers",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_f"
+    },
+    {
+      "id": "g",
+      "name": "Avoid Straight Line",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_g"
+    },
+    {
+      "id": "ex",
+      "name": "snukesnuke",
+      "url": "https://atcoder.jp/contests/abc312/tasks/abc312_h"
+    }
+  ]
+}
