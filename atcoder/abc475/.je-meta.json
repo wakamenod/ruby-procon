@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc475",
+  "contest_name": "AtCoder Beginner Contest 475",
+  "url": "https://atcoder.jp/contests/abc475",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "mnclr",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_a"
+    },
+    {
+      "id": "b",
+      "name": "Change",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_b"
+    },
+    {
+      "id": "c",
+      "name": "Walk the Line",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_c"
+    },
+    {
+      "id": "d",
+      "name": "Alphametic Prime",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_d"
+    },
+    {
+      "id": "e",
+      "name": "Quiz Competition: Qualifiers",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_e"
+    },
+    {
+      "id": "f",
+      "name": "Rectangle Filling",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_f"
+    },
+    {
+      "id": "g",
+      "name": "Has Many Divisors",
+      "url": "https://atcoder.jp/contests/abc475/tasks/abc475_g"
+    }
+  ]
+}

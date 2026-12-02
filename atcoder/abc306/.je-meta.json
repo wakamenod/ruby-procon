@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc306",
+  "contest_name": "Toyota Programming Contest 2023#3（AtCoder Beginner Contest 306）",
+  "url": "https://atcoder.jp/contests/abc306",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Echo",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_a"
+    },
+    {
+      "id": "b",
+      "name": "Base 2",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_b"
+    },
+    {
+      "id": "c",
+      "name": "Centers",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_c"
+    },
+    {
+      "id": "d",
+      "name": "Poisonous Full-Course",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_d"
+    },
+    {
+      "id": "e",
+      "name": "Best Performances",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_e"
+    },
+    {
+      "id": "f",
+      "name": "Merge Sets",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_f"
+    },
+    {
+      "id": "g",
+      "name": "Return to 1",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_g"
+    },
+    {
+      "id": "ex",
+      "name": "Balance Scale",
+      "url": "https://atcoder.jp/contests/abc306/tasks/abc306_h"
+    }
+  ]
+}

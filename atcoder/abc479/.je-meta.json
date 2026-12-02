@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc479",
+  "contest_name": "AtCoder Beginner Contest 479",
+  "url": "https://atcoder.jp/contests/abc479",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Odd Index Sum",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_a"
+    },
+    {
+      "id": "b",
+      "name": "Longest Rainy Streak",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_b"
+    },
+    {
+      "id": "c",
+      "name": "Bento Packing",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_c"
+    },
+    {
+      "id": "d",
+      "name": "Back and Forth Distance",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_d"
+    },
+    {
+      "id": "e",
+      "name": "Cut and Add",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_e"
+    },
+    {
+      "id": "f",
+      "name": "Narrow Passage",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_f"
+    },
+    {
+      "id": "g",
+      "name": "Tuning",
+      "url": "https://atcoder.jp/contests/abc479/tasks/abc479_g"
+    }
+  ]
+}

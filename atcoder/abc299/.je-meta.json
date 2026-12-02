@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc299",
+  "contest_name": "Tokio Marine & Nichido Fire Insurance Programming Contest 2023（AtCoder Beginner Contest 299)",
+  "url": "https://atcoder.jp/contests/abc299",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Treasure Chest",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_a"
+    },
+    {
+      "id": "b",
+      "name": "Trick Taking",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_b"
+    },
+    {
+      "id": "c",
+      "name": "Dango",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_c"
+    },
+    {
+      "id": "d",
+      "name": "Find by Query",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_d"
+    },
+    {
+      "id": "e",
+      "name": "Nearest Black Vertex",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_e"
+    },
+    {
+      "id": "f",
+      "name": "Square Subsequence",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_f"
+    },
+    {
+      "id": "g",
+      "name": "Minimum Permutation",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_g"
+    },
+    {
+      "id": "ex",
+      "name": "Dice Sum Infinity",
+      "url": "https://atcoder.jp/contests/abc299/tasks/abc299_h"
+    }
+  ]
+}

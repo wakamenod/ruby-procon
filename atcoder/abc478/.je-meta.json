@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc478",
+  "contest_name": "AtCoder Beginner Contest 478",
+  "url": "https://atcoder.jp/contests/abc478",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Grapes",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_a"
+    },
+    {
+      "id": "b",
+      "name": "Topping",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_b"
+    },
+    {
+      "id": "c",
+      "name": "Sort Subarray",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_c"
+    },
+    {
+      "id": "d",
+      "name": "Range Set Insertion Query",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_d"
+    },
+    {
+      "id": "e",
+      "name": "lt and le",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_e"
+    },
+    {
+      "id": "f",
+      "name": "Min-First Search",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_f"
+    },
+    {
+      "id": "g",
+      "name": "Division Point Hull",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_g"
+    }
+  ]
+}

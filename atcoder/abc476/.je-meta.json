@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc476",
+  "contest_name": "JIJ Programming Contest 2026（AtCoder Beginner Contest 476）",
+  "url": "https://atcoder.jp/contests/abc476",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Appender",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_a"
+    },
+    {
+      "id": "b",
+      "name": "Wild Card",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_b"
+    },
+    {
+      "id": "c",
+      "name": "Third Largest Number",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_c"
+    },
+    {
+      "id": "d",
+      "name": "Automat",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_d"
+    },
+    {
+      "id": "e",
+      "name": "Min-Max Swap",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_e"
+    },
+    {
+      "id": "f",
+      "name": "Chebyshev Cafe",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_f"
+    },
+    {
+      "id": "g",
+      "name": "Increasing Popcount",
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_g"
+    }
+  ]
+}

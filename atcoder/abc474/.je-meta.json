@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc474",
+  "contest_name": "AtCoder Beginner Contest 474",
+  "url": "https://atcoder.jp/contests/abc474",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Not X",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_a"
+    },
+    {
+      "id": "b",
+      "name": "Exit Order",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_b"
+    },
+    {
+      "id": "c",
+      "name": "Remove and Append",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_c"
+    },
+    {
+      "id": "d",
+      "name": "Outweigh",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_d"
+    },
+    {
+      "id": "e",
+      "name": "One Time Coupon",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_e"
+    },
+    {
+      "id": "f",
+      "name": "Increment All Divisors",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_f"
+    },
+    {
+      "id": "g",
+      "name": "LRUD Moving 2",
+      "url": "https://atcoder.jp/contests/abc474/tasks/abc474_g"
+    }
+  ]
+}

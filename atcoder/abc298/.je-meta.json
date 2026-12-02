@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc298",
+  "contest_name": "TOYOTA MOTOR CORPORATION Programming Contest 2023#1 (AtCoder Beginner Contest 298)",
+  "url": "https://atcoder.jp/contests/abc298",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Job Interview",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_a"
+    },
+    {
+      "id": "b",
+      "name": "Coloring Matrix",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_b"
+    },
+    {
+      "id": "c",
+      "name": "Cards Query Problem",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_c"
+    },
+    {
+      "id": "d",
+      "name": "Writing a Numeral",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_d"
+    },
+    {
+      "id": "e",
+      "name": "Unfair Sugoroku",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_e"
+    },
+    {
+      "id": "f",
+      "name": "Rook Score",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_f"
+    },
+    {
+      "id": "g",
+      "name": "Strawberry War",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_g"
+    },
+    {
+      "id": "ex",
+      "name": "Sum of Min of Length",
+      "url": "https://atcoder.jp/contests/abc298/tasks/abc298_h"
+    }
+  ]
+}

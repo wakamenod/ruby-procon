@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc303",
+  "contest_name": "NS Solutions Corporation Programming Contest 2023（AtCoder Beginner Contest 303）",
+  "url": "https://atcoder.jp/contests/abc303",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Similar String",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_a"
+    },
+    {
+      "id": "b",
+      "name": "Discord",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_b"
+    },
+    {
+      "id": "c",
+      "name": "Dash",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_c"
+    },
+    {
+      "id": "d",
+      "name": "Shift vs. CapsLock",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_d"
+    },
+    {
+      "id": "e",
+      "name": "A Gift From the Stars",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_e"
+    },
+    {
+      "id": "f",
+      "name": "Damage over Time",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_f"
+    },
+    {
+      "id": "g",
+      "name": "Bags Game",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_g"
+    },
+    {
+      "id": "ex",
+      "name": "Constrained Tree Degree",
+      "url": "https://atcoder.jp/contests/abc303/tasks/abc303_h"
+    }
+  ]
+}

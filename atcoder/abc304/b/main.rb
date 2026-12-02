@@ -1,6 +1,2 @@
-$stdin = DATA
-n = gets.to_i
-p gets.split.take(n).collect(&:to_i)
-__END__
-3
-10 20 30
+N=gets.chomp
+puts N[0...[3, N.size].min] + ('0' * [N.size - 3, 0].max)

@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc473",
+  "contest_name": "AtCoder Beginner Contest 473",
+  "url": "https://atcoder.jp/contests/abc473",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Second Half Sum",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_a"
+    },
+    {
+      "id": "b",
+      "name": "Old Maid",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_b"
+    },
+    {
+      "id": "c",
+      "name": "Change Schools",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_c"
+    },
+    {
+      "id": "d",
+      "name": "Coefficient Stair",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_d"
+    },
+    {
+      "id": "e",
+      "name": "K-Divisible Subarrays",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_e"
+    },
+    {
+      "id": "f",
+      "name": "A/AB Insertion",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_f"
+    },
+    {
+      "id": "g",
+      "name": "Wipeout",
+      "url": "https://atcoder.jp/contests/abc473/tasks/abc473_g"
+    }
+  ]
+}

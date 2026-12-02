@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc302",
+  "contest_name": "TOYOTA MOTOR CORPORATION Programming Contest 2023#2 (AtCoder Beginner Contest 302)",
+  "url": "https://atcoder.jp/contests/abc302",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Attack",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_a"
+    },
+    {
+      "id": "b",
+      "name": "Find snuke",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_b"
+    },
+    {
+      "id": "c",
+      "name": "Almost Equal",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_c"
+    },
+    {
+      "id": "d",
+      "name": "Impartial Gift",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_d"
+    },
+    {
+      "id": "e",
+      "name": "Isolation",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_e"
+    },
+    {
+      "id": "f",
+      "name": "Merge Set",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_f"
+    },
+    {
+      "id": "g",
+      "name": "Sort from 1 to 4",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_g"
+    },
+    {
+      "id": "ex",
+      "name": "Ball Collector",
+      "url": "https://atcoder.jp/contests/abc302/tasks/abc302_h"
+    }
+  ]
+}

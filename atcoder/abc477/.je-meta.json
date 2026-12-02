@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc477",
+  "contest_name": "UNICORNProgramming Contest2026(AtCoder Beginner Contest 477)",
+  "url": "https://atcoder.jp/contests/abc477",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Traffic Light",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_a"
+    },
+    {
+      "id": "b",
+      "name": "Standing Outliers",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_b"
+    },
+    {
+      "id": "c",
+      "name": "Range Search Query",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_c"
+    },
+    {
+      "id": "d",
+      "name": "Masking Tape",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_d"
+    },
+    {
+      "id": "e",
+      "name": "Wheel Distance",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_e"
+    },
+    {
+      "id": "f",
+      "name": "Count Cells in a Window",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_f"
+    },
+    {
+      "id": "g",
+      "name": "Frequency Query on Tree",
+      "url": "https://atcoder.jp/contests/abc477/tasks/abc477_g"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc300",
+  "contest_name": "UNIQUE VISION Programming Contest 2023 Spring(AtCoder Beginner Contest 300)",
+  "url": "https://atcoder.jp/contests/abc300",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "N-choice question",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_a"
+    },
+    {
+      "id": "b",
+      "name": "Same Map in the RPG World",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_b"
+    },
+    {
+      "id": "c",
+      "name": "Cross",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_c"
+    },
+    {
+      "id": "d",
+      "name": "AABCC",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_d"
+    },
+    {
+      "id": "e",
+      "name": "Dice Product 3",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_e"
+    },
+    {
+      "id": "f",
+      "name": "More Holidays",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_f"
+    },
+    {
+      "id": "g",
+      "name": "P-smooth number",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_g"
+    },
+    {
+      "id": "ex",
+      "name": "Fibonacci: Revisited",
+      "url": "https://atcoder.jp/contests/abc300/tasks/abc300_h"
+    }
+  ]
+}

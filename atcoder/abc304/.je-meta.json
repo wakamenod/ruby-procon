@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc304",
+  "contest_name": "Tokio Marine & Nichido Fire Insurance Programming Contest 2023（AtCoder Beginner Contest 304)",
+  "url": "https://atcoder.jp/contests/abc304",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "First Player",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_a"
+    },
+    {
+      "id": "b",
+      "name": "Subscribers",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_b"
+    },
+    {
+      "id": "c",
+      "name": "Virus",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_c"
+    },
+    {
+      "id": "d",
+      "name": "A Piece of Cake",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_d"
+    },
+    {
+      "id": "e",
+      "name": "Good Graph",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_e"
+    },
+    {
+      "id": "f",
+      "name": "Shift Table",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_f"
+    },
+    {
+      "id": "g",
+      "name": "Max of Medians",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_g"
+    },
+    {
+      "id": "ex",
+      "name": "Constrained Topological Sort",
+      "url": "https://atcoder.jp/contests/abc304/tasks/abc304_h"
+    }
+  ]
+}
