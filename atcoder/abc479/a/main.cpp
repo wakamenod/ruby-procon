@@ -15,7 +15,7 @@ int main() {
   int sum = 0;
   for (int i=0; i<N; i++) {
     int a; cin >> a;
-    if (i%2==0) sum +=a; 
+    if (i%2==0) sum +=a;
   }
   cout << sum << endl;
   return 0;

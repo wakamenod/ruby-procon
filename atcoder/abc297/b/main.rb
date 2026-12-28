@@ -1,6 +1,4 @@
-$stdin = DATA
-n = gets.to_i
-p gets.split.take(n).collect(&:to_i)
-__END__
-3
-10 20 30
+S = gets.chomp
+a = S.index("B").even? != S.rindex("B").even?
+b = S.index("R") < S.index("K") && S.index("K") < S.rindex("R")
+puts (a&&b)?"Yes":"No"

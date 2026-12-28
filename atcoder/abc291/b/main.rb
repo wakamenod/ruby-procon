@@ -1,6 +1,3 @@
-$stdin = DATA
 n = gets.to_i
-p gets.split.take(n).collect(&:to_i)
-__END__
-3
-10 20 30
+x = gets.split.map(&:to_i).sort
+puts x[n...-n].sum / (x.size-n*2).to_f
