@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc486",
+  "contest_name": "AtCoder Beginner Contest 486",
+  "url": "https://atcoder.jp/contests/abc486",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Phonetic Alphabet",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_a"
+    },
+    {
+      "id": "b",
+      "name": "Player Substitution",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_b"
+    },
+    {
+      "id": "c",
+      "name": "Skip Lighting",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_c"
+    },
+    {
+      "id": "d",
+      "name": "Monsters",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_d"
+    },
+    {
+      "id": "e",
+      "name": "Increasing Walk",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_e"
+    },
+    {
+      "id": "f",
+      "name": "Increasing Diversity",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_f"
+    },
+    {
+      "id": "g",
+      "name": "Automaton Testing",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_g"
+    }
+  ]
+}

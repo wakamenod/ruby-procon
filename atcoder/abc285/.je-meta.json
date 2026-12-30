@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc285",
+  "contest_name": "AtCoder Beginner Contest 285",
+  "url": "https://atcoder.jp/contests/abc285",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Edge Checker 2",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_a"
+    },
+    {
+      "id": "b",
+      "name": "Longest Uncommon Prefix",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_b"
+    },
+    {
+      "id": "c",
+      "name": "abc285_brutmhyhiizp",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_c"
+    },
+    {
+      "id": "d",
+      "name": "Change Usernames",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_d"
+    },
+    {
+      "id": "e",
+      "name": "Work or Rest",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_e"
+    },
+    {
+      "id": "f",
+      "name": "Substring of Sorted String",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_f"
+    },
+    {
+      "id": "g",
+      "name": "Tatami",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_g"
+    },
+    {
+      "id": "ex",
+      "name": "Avoid Square Number",
+      "url": "https://atcoder.jp/contests/abc285/tasks/abc285_h"
+    }
+  ]
+}

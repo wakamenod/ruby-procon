@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc274",
+  "contest_name": "キーエンスプログラミングコンテスト2022（AtCoder Beginner Contest 274）",
+  "url": "https://atcoder.jp/contests/abc274",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Batting Average",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_a"
+    },
+    {
+      "id": "b",
+      "name": "Line Sensor",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_b"
+    },
+    {
+      "id": "c",
+      "name": "Ameba",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_c"
+    },
+    {
+      "id": "d",
+      "name": "Robot Arms 2",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_d"
+    },
+    {
+      "id": "e",
+      "name": "Booster",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_e"
+    },
+    {
+      "id": "f",
+      "name": "Fishing",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_f"
+    },
+    {
+      "id": "g",
+      "name": "Security Camera 3",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_g"
+    },
+    {
+      "id": "ex",
+      "name": "XOR Sum of Arrays",
+      "url": "https://atcoder.jp/contests/abc274/tasks/abc274_h"
+    }
+  ]
+}

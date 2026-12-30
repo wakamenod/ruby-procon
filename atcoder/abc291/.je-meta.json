@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc291",
+  "contest_name": "AtCoder Beginner Contest 291（Sponsored by TOYOTA SYSTEMS）",
+  "url": "https://atcoder.jp/contests/abc291",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "camel Case",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_a"
+    },
+    {
+      "id": "b",
+      "name": "Trimmed Mean",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_b"
+    },
+    {
+      "id": "c",
+      "name": "LRUD Instructions 2",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_c"
+    },
+    {
+      "id": "d",
+      "name": "Flip Cards",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_d"
+    },
+    {
+      "id": "e",
+      "name": "Find Permutation",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_e"
+    },
+    {
+      "id": "f",
+      "name": "Teleporter and Closed off",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_f"
+    },
+    {
+      "id": "g",
+      "name": "OR Sum",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_g"
+    },
+    {
+      "id": "ex",
+      "name": "Balanced Tree",
+      "url": "https://atcoder.jp/contests/abc291/tasks/abc291_h"
+    }
+  ]
+}

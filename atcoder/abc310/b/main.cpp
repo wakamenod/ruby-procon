@@ -8,49 +8,54 @@
 #include <cmath>
 using namespace std;
 
+struct Item {
+  int price;
+  vector<int> features;
+  bool operator<(const Item& o) const {return price < o.price;};
+  bool hasAllFeatures(const Item& o) const {
+    for (int of : o.features) {
+      bool has = false;
+      for (int f : features) {
+        if (f == of) has = true;
+      }
+      if (!has) return false;
+    }
+    return true;
+  }
+  bool isCheaper(const Item& o) const {return o.price > price;};
+  bool hasUniqueFeature(const Item& o ) const {
+    for (int f : features) {
+      bool has = false;
+      for (int of : o.features) {
+        if (of == f) has = true;
+      }
+      if(!has) return true;
+    }
+    return false;
+  }
+
+public:
+  Item(int p, vector<int>fs): price(p), features(fs) {}
+};
+
 int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
-  int N, M; cin>>N>>M;
-  vector<int>P(N);
-  vector<vector<int>>F(N);
+  int N, M; cin >> N >> M;
+  vector<Item> items;
   for (int i=0; i<N; i++) {
-    cin>>P[i];
-    int C; cin>>C;
-    vector<int>f(C);
-    for (int j=0; j<C; j++) cin>>f[j];
-    F[i]=f;
+    int p, c; cin >> p >> c;
+    vector<int>f(c); for (int j=0; j<c; j++) cin>> f[j];
+    items.push_back(Item(p, f));
   }
-
-  for (int i=0; i<N; i++) {
-    for (int j=0; j<N; j++) {
-      if (i==j) continue;
-      if (P[i] >= P[j]) {
-        bool all_found = true;
-        for (int k=0; k<F[j].size(); k++) {
-          bool found = false;
-          for (int l=0; l<F[i].size(); l++) {
-            if (F[j][k] == F[i][l]) found=true;
-          }
-          if (!found) all_found=false;
-        }
-        if (all_found) {
-          if (P[i] > P[j]) {
-            cout << "Yes" << endl;
-            cout << i << " " << j << endl;
-            return 0;
-          }
-          for (int k=0; k<F[j].size(); k++) {
-            bool found = false;
-            for (int l=0; l<F[i].size(); l++) {
-              if (F[j][k] == F[i][l]) found=true;
-            }
-            if (!found) {
-              cout << "Yes" << endl;
-              return 0;
-            }
-          }
-        }
+  sort(items.begin(), items.end());
+  for (int j=0; j<N; j++) {
+    for (int i=j+1; i<N; i++) {
+      Item ij = items[j];
+      Item ii = items[i];
+      if (ij.hasAllFeatures(ii) && (ij.isCheaper(ii) || ij.hasUniqueFeature(ii))) {
+        cout << "Yes" << endl;
+        return 0;
       }
     }
   }

@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc309",
+  "contest_name": "Denso Create Programming Contest 2023 (AtCoder Beginner Contest 309)",
+  "url": "https://atcoder.jp/contests/abc309",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Nine",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_a"
+    },
+    {
+      "id": "b",
+      "name": "Rotate",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_b"
+    },
+    {
+      "id": "c",
+      "name": "Medicine",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_c"
+    },
+    {
+      "id": "d",
+      "name": "Add One Edge",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_d"
+    },
+    {
+      "id": "e",
+      "name": "Family and Insurance",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_e"
+    },
+    {
+      "id": "f",
+      "name": "Box in Box",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_f"
+    },
+    {
+      "id": "g",
+      "name": "Ban Permutation",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_g"
+    },
+    {
+      "id": "ex",
+      "name": "Simple Path Counting Problem",
+      "url": "https://atcoder.jp/contests/abc309/tasks/abc309_h"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc207",
+  "contest_name": "AtCoder Beginner Contest 207",
+  "url": "https://atcoder.jp/contests/abc207",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Repression",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_a"
+    },
+    {
+      "id": "b",
+      "name": "Hydrate",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_b"
+    },
+    {
+      "id": "c",
+      "name": "Many Segments",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_c"
+    },
+    {
+      "id": "d",
+      "name": "Congruence Points",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_d"
+    },
+    {
+      "id": "e",
+      "name": "Mod i",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_e"
+    },
+    {
+      "id": "f",
+      "name": "Tree Patrolling",
+      "url": "https://atcoder.jp/contests/abc207/tasks/abc207_f"
+    }
+  ]
+}

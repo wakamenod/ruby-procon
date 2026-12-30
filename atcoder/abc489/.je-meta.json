@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc489",
+  "contest_name": "UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)",
+  "url": "https://atcoder.jp/contests/abc489",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Advent Calendar",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_a"
+    },
+    {
+      "id": "b",
+      "name": "Matchups",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_b"
+    },
+    {
+      "id": "c",
+      "name": "Meeting Room Reservation",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_c"
+    },
+    {
+      "id": "d",
+      "name": "Christmas Wish Exchange",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_d"
+    },
+    {
+      "id": "e",
+      "name": "Two Santas",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_e"
+    },
+    {
+      "id": "f",
+      "name": "Koch Curve",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_f"
+    },
+    {
+      "id": "g",
+      "name": "LCA Hash",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_g"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc279",
+  "contest_name": "TOYOTA SYSTEMS Programming Contest 2022(AtCoder Beginner Contest 279)",
+  "url": "https://atcoder.jp/contests/abc279",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "wwwvvvvvv",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_a"
+    },
+    {
+      "id": "b",
+      "name": "LOOKUP",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_b"
+    },
+    {
+      "id": "c",
+      "name": "RANDOM",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_c"
+    },
+    {
+      "id": "d",
+      "name": "Freefall",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_d"
+    },
+    {
+      "id": "e",
+      "name": "Cheating Amidakuji",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_e"
+    },
+    {
+      "id": "f",
+      "name": "BOX",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_f"
+    },
+    {
+      "id": "g",
+      "name": "At Most 2 Colors",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_g"
+    },
+    {
+      "id": "ex",
+      "name": "Sum of Prod of Min",
+      "url": "https://atcoder.jp/contests/abc279/tasks/abc279_h"
+    }
+  ]
+}

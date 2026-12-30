@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc295",
+  "contest_name": "AtCoder Beginner Contest 295",
+  "url": "https://atcoder.jp/contests/abc295",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Probably English",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_a"
+    },
+    {
+      "id": "b",
+      "name": "Bombs",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_b"
+    },
+    {
+      "id": "c",
+      "name": "Socks",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_c"
+    },
+    {
+      "id": "d",
+      "name": "Three Days Ago",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_d"
+    },
+    {
+      "id": "e",
+      "name": "Kth Number",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_e"
+    },
+    {
+      "id": "f",
+      "name": "substr = S",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_f"
+    },
+    {
+      "id": "g",
+      "name": "Minimum Reachable City",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_g"
+    },
+    {
+      "id": "ex",
+      "name": "E or m",
+      "url": "https://atcoder.jp/contests/abc295/tasks/abc295_h"
+    }
+  ]
+}

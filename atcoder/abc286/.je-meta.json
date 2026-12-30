@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc286",
+  "contest_name": "UL Systems Programming Contest 2023(AtCoder Beginner Contest 286)",
+  "url": "https://atcoder.jp/contests/abc286",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Range Swap",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_a"
+    },
+    {
+      "id": "b",
+      "name": "Cat",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_b"
+    },
+    {
+      "id": "c",
+      "name": "Rotate and Palindrome",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_c"
+    },
+    {
+      "id": "d",
+      "name": "Money in Hand",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_d"
+    },
+    {
+      "id": "e",
+      "name": "Souvenir",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_e"
+    },
+    {
+      "id": "f",
+      "name": "Guess The Number 2",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_f"
+    },
+    {
+      "id": "g",
+      "name": "Unique Walk",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_g"
+    },
+    {
+      "id": "ex",
+      "name": "Don't Swim",
+      "url": "https://atcoder.jp/contests/abc286/tasks/abc286_h"
+    }
+  ]
+}

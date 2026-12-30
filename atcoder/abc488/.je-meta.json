@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc488",
+  "contest_name": "AtCoder Beginner Contest 488",
+  "url": "https://atcoder.jp/contests/abc488",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "AB",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_a"
+    },
+    {
+      "id": "b",
+      "name": "Abstract",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_b"
+    },
+    {
+      "id": "c",
+      "name": "Swap to Gather 2",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_c"
+    },
+    {
+      "id": "d",
+      "name": "Moving Rooms",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_d"
+    },
+    {
+      "id": "e",
+      "name": "High Average Segments",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_e"
+    },
+    {
+      "id": "f",
+      "name": "Visible Numbers",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_f"
+    },
+    {
+      "id": "g",
+      "name": "Simple Math ?",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_g"
+    }
+  ]
+}

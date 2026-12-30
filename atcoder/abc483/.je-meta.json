@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc483",
+  "contest_name": "AtCoder Beginner Contest 483",
+  "url": "https://atcoder.jp/contests/abc483",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Double-Sided Printing",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_a"
+    },
+    {
+      "id": "b",
+      "name": "Flip Card Stack",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_b"
+    },
+    {
+      "id": "c",
+      "name": "Second Choice Election",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_c"
+    },
+    {
+      "id": "d",
+      "name": "Glitchy Robot",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_d"
+    },
+    {
+      "id": "e",
+      "name": "Typo Pairs",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_e"
+    },
+    {
+      "id": "f",
+      "name": "Sum of Mod of Linear",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_f"
+    },
+    {
+      "id": "g",
+      "name": "Qualification",
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_g"
+    }
+  ]
+}

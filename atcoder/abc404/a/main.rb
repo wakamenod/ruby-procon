@@ -1,3 +1,1 @@
-S = gets.chomp.chars.sort
-A = "abcdefghijklmnopqrstuvwxyz".chars
-puts A.find.with_index{ |a, i| a != S[i]}
+puts ('a'..'z').to_a.zip(gets.chomp.chars.sort).find{|i| i[0] != i[1]}[0]

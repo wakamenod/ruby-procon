@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc276",
+  "contest_name": "AtCoder Beginner Contest 276",
+  "url": "https://atcoder.jp/contests/abc276",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Rightmost",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_a"
+    },
+    {
+      "id": "b",
+      "name": "Adjacency List",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_b"
+    },
+    {
+      "id": "c",
+      "name": "Previous Permutation",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_c"
+    },
+    {
+      "id": "d",
+      "name": "Divide by 2 or 3",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_d"
+    },
+    {
+      "id": "e",
+      "name": "Round Trip",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_e"
+    },
+    {
+      "id": "f",
+      "name": "Double Chance",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_f"
+    },
+    {
+      "id": "g",
+      "name": "Count Sequences",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_g"
+    },
+    {
+      "id": "ex",
+      "name": "Construct a Matrix",
+      "url": "https://atcoder.jp/contests/abc276/tasks/abc276_h"
+    }
+  ]
+}

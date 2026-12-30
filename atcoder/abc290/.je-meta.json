@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc290",
+  "contest_name": "Toyota Programming Contest 2023 Spring Qual B（AtCoder Beginner Contest 290）",
+  "url": "https://atcoder.jp/contests/abc290",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Contest Result",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_a"
+    },
+    {
+      "id": "b",
+      "name": "Qual B",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_b"
+    },
+    {
+      "id": "c",
+      "name": "Max MEX",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_c"
+    },
+    {
+      "id": "d",
+      "name": "Marking",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_d"
+    },
+    {
+      "id": "e",
+      "name": "Make it Palindrome",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_e"
+    },
+    {
+      "id": "f",
+      "name": "Maximum Diameter",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_f"
+    },
+    {
+      "id": "g",
+      "name": "Edge Elimination",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_g"
+    },
+    {
+      "id": "ex",
+      "name": "Bow Meow Optimization",
+      "url": "https://atcoder.jp/contests/abc290/tasks/abc290_h"
+    }
+  ]
+}

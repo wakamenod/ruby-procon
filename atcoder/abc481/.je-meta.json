@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc481",
+  "contest_name": "SMBC Programming Contest #2 (AtCoder Beginner Contest 481）",
+  "url": "https://atcoder.jp/contests/abc481",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Digits of A+B",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_a"
+    },
+    {
+      "id": "b",
+      "name": "Polyline",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_b"
+    },
+    {
+      "id": "c",
+      "name": "Bank Accounts",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_c"
+    },
+    {
+      "id": "d",
+      "name": "Autopilot",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_d"
+    },
+    {
+      "id": "e",
+      "name": "Most Brilliant Starry Sky",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_e"
+    },
+    {
+      "id": "f",
+      "name": "Evil Shortest Path",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_f"
+    },
+    {
+      "id": "g",
+      "name": "Half-Baked",
+      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_g"
+    }
+  ]
+}

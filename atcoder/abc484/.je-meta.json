@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc484",
+  "contest_name": "AtCoder Beginner Contest 484",
+  "url": "https://atcoder.jp/contests/abc484",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Chocolate Bar Count",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_a"
+    },
+    {
+      "id": "b",
+      "name": "Nineball",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_b"
+    },
+    {
+      "id": "c",
+      "name": "Move One Card",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_c"
+    },
+    {
+      "id": "d",
+      "name": "Move One Card Left",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_d"
+    },
+    {
+      "id": "e",
+      "name": "Subsegment Sum Finder",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_e"
+    },
+    {
+      "id": "f",
+      "name": "Make them monochrome",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_f"
+    },
+    {
+      "id": "g",
+      "name": "Wildcard Construction",
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_g"
+    }
+  ]
+}

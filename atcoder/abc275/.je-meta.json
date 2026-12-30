@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc275",
+  "contest_name": "AtCoder Beginner Contest 275",
+  "url": "https://atcoder.jp/contests/abc275",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Find Takahashi",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_a"
+    },
+    {
+      "id": "b",
+      "name": "ABC-DEF",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_b"
+    },
+    {
+      "id": "c",
+      "name": "Counting Squares",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_c"
+    },
+    {
+      "id": "d",
+      "name": "Yet Another Recursive Function",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_d"
+    },
+    {
+      "id": "e",
+      "name": "Sugoroku 4",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_e"
+    },
+    {
+      "id": "f",
+      "name": "Erase Subarrays",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_f"
+    },
+    {
+      "id": "g",
+      "name": "Infinite Knapsack",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_g"
+    },
+    {
+      "id": "ex",
+      "name": "Monster",
+      "url": "https://atcoder.jp/contests/abc275/tasks/abc275_h"
+    }
+  ]
+}

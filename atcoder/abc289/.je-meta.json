@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc289",
+  "contest_name": "Ｓｋｙ Inc, Programming Contest 2023（AtCoder Beginner Contest 289）",
+  "url": "https://atcoder.jp/contests/abc289",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "flip",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_a"
+    },
+    {
+      "id": "b",
+      "name": "V",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_b"
+    },
+    {
+      "id": "c",
+      "name": "Coverage",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_c"
+    },
+    {
+      "id": "d",
+      "name": "Step Up Robot",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_d"
+    },
+    {
+      "id": "e",
+      "name": "Swap Places",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_e"
+    },
+    {
+      "id": "f",
+      "name": "Teleporter Takahashi",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_f"
+    },
+    {
+      "id": "g",
+      "name": "Shopping in AtCoder store",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_g"
+    },
+    {
+      "id": "ex",
+      "name": "Trio",
+      "url": "https://atcoder.jp/contests/abc289/tasks/abc289_h"
+    }
+  ]
+}

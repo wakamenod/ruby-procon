@@ -11,13 +11,17 @@ using namespace std;
 int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
-  long long N, L, R; cin>>N>>L>>R;
+  int N, L, R; cin >>N>>L>>R;
+  vector<int>A(N); for (int i=0; i<N; i++) cin>>A[i];
   for (int i=0; i<N; i++) {
-    long long A; cin>>A;
-    long long X = max(abs(L-A), abs(R-A));
-    if (i>0) cout << " ";
-    cout << X;
-}
+    for (int x=L; x<=R; x++) {
+      bool can=true;
+      for (int y=L; y<=R; y++) {
+        if (abs(x-A[i]) > abs(y-A[i])) can=false;
+      }
+      if (can) cout << x << " ";
+    }
+  }
 
   return 0;
 }

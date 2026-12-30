@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc480",
+  "contest_name": "AtCoder Beginner Contest 480",
+  "url": "https://atcoder.jp/contests/abc480",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "ADjacent",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_a"
+    },
+    {
+      "id": "b",
+      "name": "Invalid Vote",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_b"
+    },
+    {
+      "id": "c",
+      "name": "Self-Stopping Shower",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_c"
+    },
+    {
+      "id": "d",
+      "name": "Concatenation of Prefixes",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_d"
+    },
+    {
+      "id": "e",
+      "name": "Product-Bounded Arithmetic Sequences",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_e"
+    },
+    {
+      "id": "f",
+      "name": "Cake Cutting",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_f"
+    },
+    {
+      "id": "g",
+      "name": "Zonal Score Minimization",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_g"
+    }
+  ]
+}

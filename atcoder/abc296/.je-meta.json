@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc296",
+  "contest_name": "AtCoder Beginner Contest 296",
+  "url": "https://atcoder.jp/contests/abc296",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Alternately",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_a"
+    },
+    {
+      "id": "b",
+      "name": "Chessboard",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_b"
+    },
+    {
+      "id": "c",
+      "name": "Gap Existence",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_c"
+    },
+    {
+      "id": "d",
+      "name": "M<=ab",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_d"
+    },
+    {
+      "id": "e",
+      "name": "Transition Game",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_e"
+    },
+    {
+      "id": "f",
+      "name": "Simultaneous Swap",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_f"
+    },
+    {
+      "id": "g",
+      "name": "Polygon and Points",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_g"
+    },
+    {
+      "id": "ex",
+      "name": "Unite",
+      "url": "https://atcoder.jp/contests/abc296/tasks/abc296_h"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc297",
+  "contest_name": "AtCoder Beginner Contest 297",
+  "url": "https://atcoder.jp/contests/abc297",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Double Click",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_a"
+    },
+    {
+      "id": "b",
+      "name": "chess960",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_b"
+    },
+    {
+      "id": "c",
+      "name": "PC on the Table",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_c"
+    },
+    {
+      "id": "d",
+      "name": "Count Subtractions",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_d"
+    },
+    {
+      "id": "e",
+      "name": "Kth Takoyaki Set",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_e"
+    },
+    {
+      "id": "f",
+      "name": "Minimum Bounding Box 2",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_f"
+    },
+    {
+      "id": "g",
+      "name": "Constrained Nim 2",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_g"
+    },
+    {
+      "id": "ex",
+      "name": "Diff Adjacent",
+      "url": "https://atcoder.jp/contests/abc297/tasks/abc297_h"
+    }
+  ]
+}

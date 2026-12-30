@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc284",
+  "contest_name": "AtCoder Beginner Contest 284",
+  "url": "https://atcoder.jp/contests/abc284",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Sequence of Strings",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_a"
+    },
+    {
+      "id": "b",
+      "name": "Multi Test Cases",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_b"
+    },
+    {
+      "id": "c",
+      "name": "Count Connected Components",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_c"
+    },
+    {
+      "id": "d",
+      "name": "Happy New Year 2023",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_d"
+    },
+    {
+      "id": "e",
+      "name": "Count Simple Paths",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_e"
+    },
+    {
+      "id": "f",
+      "name": "ABCBAC",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_f"
+    },
+    {
+      "id": "g",
+      "name": "Only Once",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_g"
+    },
+    {
+      "id": "ex",
+      "name": "Count Unlabeled Graphs",
+      "url": "https://atcoder.jp/contests/abc284/tasks/abc284_h"
+    }
+  ]
+}

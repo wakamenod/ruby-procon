@@ -1,0 +1,48 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc283",
+  "contest_name": "UNIQUE VISION Programming Contest 2022 Winter(AtCoder Beginner Contest 283)",
+  "url": "https://atcoder.jp/contests/abc283",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Power",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_a"
+    },
+    {
+      "id": "b",
+      "name": "First Query Problem",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_b"
+    },
+    {
+      "id": "c",
+      "name": "Cash Register",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_c"
+    },
+    {
+      "id": "d",
+      "name": "Scope",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_d"
+    },
+    {
+      "id": "e",
+      "name": "Don't Isolate Elements",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_e"
+    },
+    {
+      "id": "f",
+      "name": "Permutation Distance",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_f"
+    },
+    {
+      "id": "g",
+      "name": "Partial Xor Enumeration",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_g"
+    },
+    {
+      "id": "ex",
+      "name": "Popcount Sum",
+      "url": "https://atcoder.jp/contests/abc283/tasks/abc283_h"
+    }
+  ]
+}

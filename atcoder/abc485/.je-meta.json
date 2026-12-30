@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc485",
+  "contest_name": "AtCoder Beginner Contest 485",
+  "url": "https://atcoder.jp/contests/abc485",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Same Side",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_a"
+    },
+    {
+      "id": "b",
+      "name": "Faucets and Drains",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_b"
+    },
+    {
+      "id": "c",
+      "name": "Different Neighbor",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_c"
+    },
+    {
+      "id": "d",
+      "name": "ABC|ABC|ABC",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_d"
+    },
+    {
+      "id": "e",
+      "name": "Colorful Route",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_e"
+    },
+    {
+      "id": "f",
+      "name": "Big Bridge",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_f"
+    },
+    {
+      "id": "g",
+      "name": "Similar Adjacent Subarrays",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_g"
+    }
+  ]
+}

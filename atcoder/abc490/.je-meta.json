@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc490",
+  "contest_name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+  "url": "https://atcoder.jp/contests/abc490",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Checkout for Merchandise",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_a"
+    },
+    {
+      "id": "b",
+      "name": "Ring of Can Badges",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_b"
+    },
+    {
+      "id": "c",
+      "name": "Belt's Can Badge",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_c"
+    },
+    {
+      "id": "d",
+      "name": "Colored Passage Seals",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_d"
+    },
+    {
+      "id": "e",
+      "name": "Buying in Bulk, Little by Little",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_e"
+    },
+    {
+      "id": "f",
+      "name": "Circular Lights",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_f"
+    },
+    {
+      "id": "g",
+      "name": "Line of 8 Colors",
+      "url": "https://atcoder.jp/contests/abc490/tasks/abc490_g"
+    }
+  ]
+}

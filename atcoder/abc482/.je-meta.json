@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc482",
+  "contest_name": "AtCoder Beginner Contest 482",
+  "url": "https://atcoder.jp/contests/abc482",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Nigiri",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_a"
+    },
+    {
+      "id": "b",
+      "name": "Blank Bingo",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_b"
+    },
+    {
+      "id": "c",
+      "name": "Band Count",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_c"
+    },
+    {
+      "id": "d",
+      "name": "Wannabe Zombie",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_d"
+    },
+    {
+      "id": "e",
+      "name": "Diameter Endpoint Colors",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_e"
+    },
+    {
+      "id": "f",
+      "name": "Mod M Divisor",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_f"
+    },
+    {
+      "id": "g",
+      "name": "Degree Harmony 2",
+      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_g"
+    }
+  ]
+}

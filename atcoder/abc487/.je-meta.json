@@ -1,0 +1,43 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc487",
+  "contest_name": "AtCoder Beginner Contest 487",
+  "url": "https://atcoder.jp/contests/abc487",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Inch",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_a"
+    },
+    {
+      "id": "b",
+      "name": "D/vided by 2",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_b"
+    },
+    {
+      "id": "c",
+      "name": "Melonpan",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_c"
+    },
+    {
+      "id": "d",
+      "name": "Two stamps",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_d"
+    },
+    {
+      "id": "e",
+      "name": "D//v//sible",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_e"
+    },
+    {
+      "id": "f",
+      "name": "Uninchet",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_f"
+    },
+    {
+      "id": "g",
+      "name": "D///v///s///ble",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
+    }
+  ]
+}
