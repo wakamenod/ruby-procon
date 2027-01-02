@@ -1,0 +1,28 @@
+{
+  "judge": "atcoder",
+  "contest_id": "abc001",
+  "contest_name": "AtCoder Beginner Contest 001",
+  "url": "https://atcoder.jp/contests/abc001",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "積雪深差",
+      "url": "https://atcoder.jp/contests/abc001/tasks/abc001_1"
+    },
+    {
+      "id": "b",
+      "name": "視程の通報",
+      "url": "https://atcoder.jp/contests/abc001/tasks/abc001_2"
+    },
+    {
+      "id": "c",
+      "name": "風力観測",
+      "url": "https://atcoder.jp/contests/abc001/tasks/abc001_3"
+    },
+    {
+      "id": "d",
+      "name": "感雨時刻の整理",
+      "url": "https://atcoder.jp/contests/abc001/tasks/abc001_4"
+    }
+  ]
+}

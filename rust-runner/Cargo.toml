@@ -1,0 +1,12 @@
+[package]
+name = "runner"
+version = "0.1.0"
+edition = "2021"
+
+# AtCoder の問題を手元で動かすための共通プロジェクト。
+# build.sh が各問題の main.rs を src/main.rs にコピーしてビルドする。
+[dependencies]
+proconio = "0.6"
+
+[profile.release]
+debug = false

@@ -1,12 +1,10 @@
-a = []
+A = []
 gets.to_i.times {
-  q = gets.split
-  if q[0] == '1'
-    a << q[1]
+  q, t = gets.split
+  if q == "1"
+    A << t
   else
-    m = a.min
-    puts m
-    i = a.find_index(m)
-    a.delete_at(i)
+    puts A.min
+    A.delete_at(A.find_index(A.min))
   end
 }

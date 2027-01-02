@@ -1,14 +1,12 @@
-h, w = gets.split.map(&:to_i)
-c = []
-h.times { |i|
-  s = gets.chomp.chars
-  if s.find(".")
-    c[i] = s
-  end
+H, W = gets.split.map(&:to_i)
+C = []
+H.times {
+  C << gets.chars
 }
-puts c
-c.transpose
-# w.times { |i|
-#   c.delete_at(i) unless c[i].find('#')
-# }
-# puts c
+4.times {
+  while !C[0].include?("#")
+    C.delete_at(0)
+  end
+  C=C.transpose
+}
+puts C.map(&:join)
